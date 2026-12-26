@@ -1,0 +1,2038 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Identity Hub | Susheel Kumar Prajapati</title>
+
+    <meta name="description"
+        content="Explore all official websites, developer profiles, social accounts and projects of Susheel Kumar Prajapati, known as Codersusheel.">
+
+    <meta name="author" content="Susheel Kumar Prajapati">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f5f7fc">
+
+    <link rel="canonical" href="https://codersusheel.xo.je/links/">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Digital Identity Hub | Codersusheel">
+    <meta property="og:description"
+        content="One identity. Multiple platforms. Explore all my digital profiles in one place.">
+    <meta property="og:image"
+        content="https://github.com/codersusheel.png">
+
+    <link rel="icon" href="https://github.com/codersusheel.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        /* =====================================
+           01. ROOT & RESET
+        ===================================== */
+
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --primary-light: #eff6ff;
+
+            --background: #f5f7fc;
+            --surface: #ffffff;
+
+            --text: #172033;
+            --muted: #78859a;
+
+            --border: #e9edf4;
+
+            --radius: 17px;
+
+            --shadow:
+                0 5px 25px rgba(15, 23, 42, .035);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--background);
+            color: var(--text);
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        input {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        /* =====================================
+           02. LAYOUT
+        ===================================== */
+
+        .container {
+            width: min(100% - 40px, 1200px);
+            margin: auto;
+        }
+
+        /* =====================================
+           03. NAVBAR
+        ===================================== */
+
+        .navbar {
+            height: 76px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 16px;
+            font-weight: 800;
+            letter-spacing: -.5px;
+        }
+
+        .brand-icon {
+            width: 37px;
+            height: 37px;
+            display: grid;
+            place-items: center;
+            background: var(--primary);
+            color: white;
+            border-radius: 11px;
+        }
+
+        .nav-status {
+            font-size: 10px;
+            font-weight: 700;
+            color: #16804a;
+            background: #e9f8ef;
+            padding: 7px 11px;
+            border-radius: 30px;
+        }
+
+        .status-dot {
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            background: #22c55e;
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+
+        /* =====================================
+           04. HERO
+        ===================================== */
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 23px;
+            padding: 35px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            right: -150px;
+            top: -210px;
+            background: radial-gradient(
+                circle,
+                rgba(37, 99, 235, .12),
+                transparent 70%
+            );
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .avatar-wrap {
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .avatar {
+            width: 112px;
+            height: 112px;
+            object-fit: cover;
+            border-radius: 22px;
+            border: 1px solid var(--border);
+            background: var(--primary-light);
+        }
+
+        .avatar-badge {
+            position: absolute;
+            right: -7px;
+            bottom: -7px;
+            width: 26px;
+            height: 26px;
+            display: grid;
+            place-items: center;
+            color: white;
+            background: var(--primary);
+            border: 3px solid white;
+            border-radius: 50%;
+            font-size: 9px;
+        }
+
+        .hero-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--primary);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.3px;
+            text-transform: uppercase;
+            margin-bottom: 7px;
+        }
+
+        .hero h1 {
+            font-size: clamp(23px, 4vw, 32px);
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -1.2px;
+        }
+
+        .handle {
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 700;
+            margin-top: 6px;
+        }
+
+        .hero-description {
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.9;
+            max-width: 600px;
+            margin-top: 11px;
+        }
+
+        .hero-meta {
+            display: flex;
+            gap: 17px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .hero-meta span {
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 600;
+        }
+
+        .hero-meta i {
+            color: var(--primary);
+            margin-right: 5px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 9px;
+            margin-top: 17px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 15px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: white;
+            font-size: 11px;
+            font-weight: 700;
+            transition: .2s;
+        }
+
+        .btn-primary {
+            color: white;
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-light:hover {
+            color: var(--primary);
+            border-color: var(--primary);
+        }
+
+        /* =====================================
+           05. STATS
+        ===================================== */
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 13px;
+            margin: 19px 0 31px;
+        }
+
+        .stat-card {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            padding: 17px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 15px;
+        }
+
+        .stat-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            color: var(--primary);
+            background: var(--primary-light);
+            border-radius: 12px;
+        }
+
+        .stat-number {
+            font-size: 22px;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .stat-label {
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        /* =====================================
+           06. FEATURED PROFILES
+        ===================================== */
+
+        .featured-section {
+            margin-bottom: 34px;
+        }
+
+        .heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .heading h2 {
+            font-size: 18px;
+            font-weight: 800;
+            letter-spacing: -.5px;
+        }
+
+        .heading p {
+            color: var(--muted);
+            font-size: 10px;
+            margin-top: 3px;
+        }
+
+        .heading-label {
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .featured-card {
+            position: relative;
+            overflow: hidden;
+            padding: 17px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            transition: .2s;
+        }
+
+        .featured-card:hover {
+            transform: translateY(-3px);
+            border-color: #c7d8ff;
+            box-shadow: var(--shadow);
+        }
+
+        .featured-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .featured-icon {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            background: var(--primary-light);
+            color: var(--primary);
+            border-radius: 12px;
+            font-size: 17px;
+        }
+
+        .featured-star {
+            color: #e8a326;
+            font-size: 11px;
+        }
+
+        .featured-card h3 {
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .featured-card p {
+            font-size: 10px;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+
+        .featured-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--primary);
+            font-size: 10px;
+            font-weight: 700;
+            margin-top: 14px;
+        }
+
+        /* =====================================
+           07. DIRECTORY
+        ===================================== */
+
+        .directory {
+            margin-top: 32px;
+        }
+
+        .directory-heading {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 17px;
+        }
+
+        .directory-heading h2 {
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: -.6px;
+        }
+
+        .directory-heading p {
+            color: var(--muted);
+            font-size: 11px;
+            margin-top: 4px;
+        }
+
+        .result-count {
+            color: var(--muted);
+            font-size: 10px;
+            white-space: nowrap;
+        }
+
+        /* =====================================
+           08. SEARCH
+        ===================================== */
+
+        .search-box {
+            position: relative;
+            margin-bottom: 13px;
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #98a3b5;
+            font-size: 13px;
+        }
+
+        .search-box input {
+            width: 100%;
+            height: 49px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            outline: none;
+            padding: 0 15px 0 43px;
+            font-size: 12px;
+            transition: .2s;
+        }
+
+        .search-box input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, .07);
+        }
+
+        .search-box input::placeholder {
+            color: #a3adbd;
+        }
+
+        /* =====================================
+           09. FILTERS
+        ===================================== */
+
+        .filters {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 26px;
+        }
+
+        .filter-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 9px 13px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            color: #68758a;
+            font-size: 10px;
+            font-weight: 700;
+            transition: .2s;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            color: white;
+            background: var(--primary);
+            border-color: var(--primary);
+        }
+
+        /* =====================================
+           10. CATEGORY SECTIONS
+        ===================================== */
+
+        .category-section {
+            margin-bottom: 29px;
+        }
+
+        .category-section.hidden {
+            display: none;
+        }
+
+        .category-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .category-title {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+        }
+
+        .category-icon {
+            width: 37px;
+            height: 37px;
+            display: grid;
+            place-items: center;
+            color: var(--primary);
+            background: var(--primary-light);
+            border-radius: 11px;
+        }
+
+        .category-title h3 {
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .category-title p {
+            color: var(--muted);
+            font-size: 10px;
+            margin-top: 2px;
+        }
+
+        .category-total {
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        /* =====================================
+           11. PROFILE CARDS
+        ===================================== */
+
+        .profile-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 11px;
+        }
+
+        .profile-card {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 0;
+            padding: 14px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            transition: .2s;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-3px);
+            border-color: #c7d8ff;
+            box-shadow: 0 8px 23px rgba(37, 99, 235, .06);
+        }
+
+        .profile-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            background: var(--primary-light);
+            color: var(--primary);
+            border-radius: 11px;
+            font-size: 17px;
+        }
+
+        .profile-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .profile-name {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .featured-mark {
+            color: #e5a126;
+            font-size: 9px;
+        }
+
+        .profile-platform {
+            color: var(--primary);
+            font-size: 10px;
+            font-weight: 600;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            margin-top: 2px;
+        }
+
+        .profile-description {
+            color: var(--muted);
+            font-size: 10px;
+            line-height: 1.5;
+            margin-top: 4px;
+        }
+
+        .profile-arrow {
+            flex-shrink: 0;
+            color: #a4afbf;
+            font-size: 11px;
+            transition: .2s;
+        }
+
+        .profile-card:hover .profile-arrow {
+            color: var(--primary);
+            transform: translate(2px, -2px);
+        }
+
+        /* =====================================
+           12. STATES
+        ===================================== */
+
+        .state-box {
+            display: none;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            text-align: center;
+            padding: 45px 15px;
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+
+        .state-box i {
+            display: block;
+            font-size: 25px;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .state-box h3 {
+            color: var(--text);
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .state-box p {
+            font-size: 11px;
+        }
+
+        .spinner {
+            width: 27px;
+            height: 27px;
+            border: 3px solid #dce7ff;
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin .7s linear infinite;
+            margin: 0 auto 13px;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* =====================================
+           13. FOOTER
+        ===================================== */
+
+        .footer {
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+            padding: 25px 0 32px;
+            text-align: center;
+        }
+
+        .footer-brand {
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .footer p {
+            color: var(--muted);
+            font-size: 10px;
+            margin-top: 6px;
+        }
+
+        .footer a {
+            display: inline-block;
+            color: var(--primary);
+            font-size: 11px;
+            font-weight: 700;
+            margin-top: 12px;
+        }
+
+        /* =====================================
+           14. RESPONSIVE
+        ===================================== */
+
+        @media (max-width: 650px) {
+
+            .container {
+                width: min(100% - 26px, 1000px);
+            }
+
+            .hero {
+                padding: 23px 18px;
+            }
+
+            .hero-content {
+                align-items: flex-start;
+                gap: 17px;
+            }
+
+            .avatar {
+                width: 82px;
+                height: 82px;
+                border-radius: 17px;
+            }
+
+            .hero h1 {
+                font-size: 22px;
+            }
+
+            .hero-description {
+                font-size: 11px;
+            }
+
+            .featured-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .featured-card:last-child:nth-child(odd) {
+                grid-column: span 2;
+            }
+
+            .stats {
+                gap: 8px;
+            }
+
+            .stat-card {
+                padding: 12px 9px;
+                gap: 8px;
+            }
+
+            .stat-icon {
+                width: 33px;
+                height: 33px;
+                font-size: 12px;
+            }
+
+            .stat-number {
+                font-size: 18px;
+            }
+
+            .stat-label {
+                font-size: 9px;
+            }
+        }
+
+        @media (max-width: 460px) {
+
+            .container {
+                width: min(100% - 22px, 1000px);
+            }
+
+            .navbar {
+                height: 65px;
+            }
+
+            .brand {
+                font-size: 14px;
+            }
+
+            .nav-status {
+                font-size: 9px;
+                padding: 6px 8px;
+            }
+
+            .hero {
+                padding: 21px 15px;
+            }
+
+            .hero-content {
+                gap: 13px;
+            }
+
+            .avatar {
+                width: 68px;
+                height: 68px;
+                border-radius: 14px;
+            }
+
+            .hero h1 {
+                font-size: 19px;
+                letter-spacing: -.7px;
+            }
+
+            .eyebrow {
+                font-size: 8px;
+            }
+
+            .handle {
+                font-size: 11px;
+            }
+
+            .hero-description {
+                margin-left: -81px;
+                margin-top: 18px;
+            }
+
+            .hero-meta {
+                gap: 10px;
+            }
+
+            .hero-actions {
+                margin-left: -81px;
+            }
+
+            .btn {
+                padding: 9px 11px;
+                font-size: 10px;
+            }
+
+            .stats {
+                gap: 7px;
+            }
+
+            .stat-card {
+                display: block;
+                padding: 11px 7px;
+                text-align: center;
+            }
+
+            .stat-icon {
+                margin: 0 auto 7px;
+            }
+
+            .stat-number {
+                font-size: 17px;
+            }
+
+            .featured-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+
+            .featured-card {
+                padding: 13px;
+            }
+
+            .featured-card:last-child:nth-child(odd) {
+                grid-column: span 2;
+            }
+
+            .profile-grid {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+
+            .profile-card {
+                padding: 12px;
+            }
+
+            .directory-heading h2 {
+                font-size: 18px;
+            }
+
+            .filters {
+                gap: 6px;
+            }
+
+            .filter-btn {
+                padding: 8px 10px;
+                font-size: 9px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- NAVIGATION -->
+
+        <header class="navbar">
+
+            <a href="/" class="brand">
+                <span class="brand-icon">
+                    <i class="fa-solid fa-code"></i>
+                </span>
+                <span id="brandName">Codersusheel</span>
+            </a>
+
+            <div class="nav-status">
+                <span class="status-dot"></span>
+                DIGITAL DIRECTORY
+            </div>
+
+        </header>
+
+
+        <!-- PROFILE HERO -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="avatar-wrap">
+
+                    <img
+                        id="avatar"
+                        class="avatar"
+                        src="https://github.com/codersusheel.png"
+                        alt="Profile photo">
+
+                    <span class="avatar-badge">
+                        <i class="fa-solid fa-check"></i>
+                    </span>
+
+                </div>
+
+                <div class="hero-info">
+
+                    <div class="eyebrow">
+                        <i class="fa-solid fa-fingerprint"></i>
+                        DIGITAL IDENTITY
+                    </div>
+
+                    <h1 id="ownerName">
+                        Susheel Kumar Prajapati
+                    </h1>
+
+                    <div class="handle" id="username">
+                        @codersusheel
+                    </div>
+
+                    <p class="hero-description" id="description">
+                        Loading profile information...
+                    </p>
+
+                    <div class="hero-meta">
+
+                        <span>
+                            <i class="fa-solid fa-code"></i>
+                            <span id="role">Developer</span>
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span id="location">India</span>
+                        </span>
+
+                    </div>
+
+                    <div class="hero-actions">
+
+                        <a
+                            href="https://codersusheel.github.io/"
+                            id="websiteButton"
+                            class="btn btn-primary"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            <i class="fa-solid fa-globe"></i>
+                            Visit Website
+
+                        </a>
+
+                        <button
+                            type="button"
+                            class="btn btn-light"
+                            id="shareButton">
+
+                            <i class="fa-solid fa-share-nodes"></i>
+                            Share Profile
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-link"></i>
+                </div>
+
+                <div>
+                    <div class="stat-number" id="totalProfiles">0</div>
+                    <div class="stat-label">Total Profiles</div>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+
+                <div>
+                    <div class="stat-number" id="totalCategories">0</div>
+                    <div class="stat-label">Categories</div>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <div>
+                    <div class="stat-number" id="totalFeatured">0</div>
+                    <div class="stat-label">Featured Links</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PROFILES -->
+
+        <section class="featured-section" id="featuredSection">
+
+            <div class="heading">
+
+                <div>
+                    <h2>Quick Access</h2>
+                    <p>Your important digital profiles.</p>
+                </div>
+
+                <span class="heading-label">
+                    <i class="fa-solid fa-star"></i>
+                    FEATURED
+                </span>
+
+            </div>
+
+            <div class="featured-grid" id="featuredGrid"></div>
+
+        </section>
+
+
+        <!-- DIRECTORY -->
+
+        <section class="directory">
+
+            <div class="directory-heading">
+
+                <div>
+                    <h2>My Digital Presence</h2>
+                    <p>Explore all my websites, accounts and projects.</p>
+                </div>
+
+                <span class="result-count" id="resultCount">
+                    0 profiles
+                </span>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search profiles, platforms or projects..."
+                    autocomplete="off"
+                    aria-label="Search profiles">
+
+            </div>
+
+
+            <!-- FILTERS -->
+
+            <div class="filters" id="filterContainer">
+
+                <button class="filter-btn active" data-category="all">
+                    <i class="fa-solid fa-border-all"></i>
+                    All Profiles
+                </button>
+
+            </div>
+
+
+            <!-- LOADING -->
+
+            <div class="state-box" id="loadingState">
+
+                <div class="spinner"></div>
+
+                <h3>Loading digital profiles</h3>
+
+                <p>Please wait while your directory is loading.</p>
+
+            </div>
+
+
+            <!-- ERROR -->
+
+            <div class="state-box" id="errorState">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <h3>Unable to load profiles</h3>
+
+                <p id="errorMessage">
+                    Please check your profiles.json file.
+                </p>
+
+                <button class="btn btn-primary" id="retryButton" style="margin-top:15px">
+                    <i class="fa-solid fa-rotate-right"></i>
+                    Try Again
+                </button>
+
+            </div>
+
+
+            <!-- EMPTY -->
+
+            <div class="state-box" id="emptyState">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <h3>No profiles found</h3>
+
+                <p>Try another search or category.</p>
+
+            </div>
+
+
+            <!-- DYNAMIC CATEGORIES -->
+
+            <div id="directoryContent"></div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+
+            <div class="footer-brand">
+                <i class="fa-solid fa-code"></i>
+                Codersusheel
+            </div>
+
+            <p id="footerTagline">
+                One Identity. Multiple Platforms. One Digital Presence.
+            </p>
+
+            <p>
+                © <span id="currentYear"></span>
+                Susheel Kumar Prajapati.
+                All rights reserved.
+            </p>
+
+            <a href="https://codersusheel.github.io/">
+                Personal Website
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ===================================== -->
+
+    <script>
+        "use strict";
+
+
+        /* =====================================
+           01. CONFIGURATION
+        ===================================== */
+
+        const CONFIG = {
+
+            DATA_URL: "/assets/data/profiles.json",
+
+            CACHE: "no-store",
+
+            TARGET_BLANK: true
+
+        };
+
+
+        /* =====================================
+           02. DOM ELEMENTS
+        ===================================== */
+
+        const DOM = {
+
+            brandName: document.getElementById("brandName"),
+
+            ownerName: document.getElementById("ownerName"),
+
+            username: document.getElementById("username"),
+
+            description: document.getElementById("description"),
+
+            avatar: document.getElementById("avatar"),
+
+            role: document.getElementById("role"),
+
+            location: document.getElementById("location"),
+
+            websiteButton: document.getElementById("websiteButton"),
+
+            totalProfiles: document.getElementById("totalProfiles"),
+
+            totalCategories: document.getElementById("totalCategories"),
+
+            totalFeatured: document.getElementById("totalFeatured"),
+
+            featuredGrid: document.getElementById("featuredGrid"),
+
+            featuredSection: document.getElementById("featuredSection"),
+
+            filterContainer: document.getElementById("filterContainer"),
+
+            searchInput: document.getElementById("searchInput"),
+
+            directoryContent: document.getElementById("directoryContent"),
+
+            resultCount: document.getElementById("resultCount"),
+
+            loadingState: document.getElementById("loadingState"),
+
+            errorState: document.getElementById("errorState"),
+
+            emptyState: document.getElementById("emptyState"),
+
+            errorMessage: document.getElementById("errorMessage"),
+
+            retryButton: document.getElementById("retryButton"),
+
+            shareButton: document.getElementById("shareButton")
+
+        };
+
+
+        /* =====================================
+           03. APPLICATION STATE
+        ===================================== */
+
+        let profileData = null;
+
+        let activeCategory = "all";
+
+        let searchQuery = "";
+
+
+        /* =====================================
+           04. HELPERS
+        ===================================== */
+
+        function createElement(tag, className, text) {
+
+            const element = document.createElement(tag);
+
+            if (className) {
+                element.className = className;
+            }
+
+            if (text !== undefined) {
+                element.textContent = text;
+            }
+
+            return element;
+
+        }
+
+
+        function validUrl(value) {
+
+            try {
+
+                const url = new URL(value);
+
+                return url.protocol === "https:" ||
+                       url.protocol === "http:";
+
+            } catch {
+
+                return false;
+
+            }
+
+        }
+
+
+        function setState(state) {
+
+            DOM.loadingState.style.display =
+                state === "loading" ? "block" : "none";
+
+            DOM.errorState.style.display =
+                state === "error" ? "block" : "none";
+
+            DOM.emptyState.style.display =
+                state === "empty" ? "block" : "none";
+
+            DOM.directoryContent.style.display =
+                state === "ready" ? "block" : "none";
+
+            DOM.featuredSection.style.display =
+                state === "ready" && DOM.featuredGrid.children.length
+                    ? "block"
+                    : "none";
+
+        }
+
+
+        /* =====================================
+           05. LOAD JSON
+        ===================================== */
+
+        async function loadProfiles() {
+
+            setState("loading");
+
+            try {
+
+                const response = await fetch(
+                    CONFIG.DATA_URL + "?v=" + Date.now(),
+                    {
+                        cache: CONFIG.CACHE
+                    }
+                );
+
+                if (!response.ok) {
+
+                    throw new Error(
+                        "JSON file returned HTTP " + response.status
+                    );
+
+                }
+
+                const data = await response.json();
+
+                if (
+                    !data ||
+                    !data.site ||
+                    !Array.isArray(data.categories) ||
+                    !Array.isArray(data.profiles)
+                ) {
+
+                    throw new Error("Invalid profiles.json structure.");
+
+                }
+
+                profileData = data;
+
+                renderApplication();
+
+                setState("ready");
+
+            } catch (error) {
+
+                console.error("Profile loading error:", error);
+
+                DOM.errorMessage.textContent =
+                    error.message || "Unable to load profile data.";
+
+                setState("error");
+
+            }
+
+        }
+
+
+        /* =====================================
+           06. RENDER PROFILE INFORMATION
+        ===================================== */
+
+        function renderApplication() {
+
+            const site = profileData.site;
+
+            DOM.brandName.textContent =
+                site.name || "Codersusheel";
+
+            DOM.ownerName.textContent =
+                site.owner || "Susheel Kumar Prajapati";
+
+            DOM.username.textContent =
+                site.username || "@codersusheel";
+
+            DOM.description.textContent =
+                site.description || "";
+
+            DOM.role.textContent =
+                site.role || "Developer";
+
+            DOM.location.textContent =
+                site.location || "India";
+
+            DOM.avatar.src =
+                site.avatar || site.fallbackAvatar || "";
+
+            DOM.avatar.onerror = function () {
+
+                this.onerror = null;
+
+                this.src = site.fallbackAvatar || "";
+
+            };
+
+            if (validUrl(site.website)) {
+
+                DOM.websiteButton.href = site.website;
+
+            } else {
+
+                DOM.websiteButton.style.display = "none";
+
+            }
+
+            document.title =
+                (site.name || "Codersusheel") +
+                " | Digital Identity Hub";
+
+            document.getElementById("footerTagline").textContent =
+                site.tagline || "";
+
+            DOM.totalProfiles.textContent =
+                profileData.profiles.length;
+
+            DOM.totalCategories.textContent =
+                profileData.categories.length;
+
+            DOM.totalFeatured.textContent =
+                profileData.profiles.filter(
+                    profile => profile.featured === true
+                ).length;
+
+            renderFeatured();
+
+            renderFilters();
+
+            renderDirectory();
+
+        }
+
+
+        /* =====================================
+           07. CREATE PROFILE CARD
+        ===================================== */
+
+        function createProfileCard(profile) {
+
+            const card = createElement("a", "profile-card");
+
+            card.href = profile.url;
+
+            card.target = "_blank";
+
+            card.rel = "noopener noreferrer";
+
+            card.setAttribute(
+                "aria-label",
+                "Open " + profile.name
+            );
+
+            const icon = createElement("span", "profile-icon");
+
+            const iconElement = createElement("i");
+
+            iconElement.className =
+                profile.icon || "fa-solid fa-link";
+
+            icon.appendChild(iconElement);
+
+
+            const info = createElement("div", "profile-info");
+
+            const name = createElement("div", "profile-name");
+
+            name.appendChild(
+                createElement("span", "", profile.name)
+            );
+
+            if (profile.featured === true) {
+
+                const star = createElement(
+                    "i",
+                    "fa-solid fa-star featured-mark"
+                );
+
+                star.title = "Featured profile";
+
+                name.appendChild(star);
+
+            }
+
+
+            const platform = createElement(
+                "div",
+                "profile-platform",
+                profile.platform || profile.url
+            );
+
+            const description = createElement(
+                "p",
+                "profile-description",
+                profile.description || ""
+            );
+
+            info.append(name, platform, description);
+
+
+            const arrow = createElement(
+                "i",
+                "fa-solid fa-arrow-up-right-from-square profile-arrow"
+            );
+
+            card.append(icon, info, arrow);
+
+            return card;
+
+        }
+
+
+        /* =====================================
+           08. FEATURED PROFILES
+        ===================================== */
+
+        function renderFeatured() {
+
+            DOM.featuredGrid.replaceChildren();
+
+            const featured = profileData.profiles.filter(
+                profile =>
+                    profile.featured === true &&
+                    validUrl(profile.url)
+            );
+
+            featured.forEach(profile => {
+
+                const card = createElement("a", "featured-card");
+
+                card.href = profile.url;
+
+                card.target = "_blank";
+
+                card.rel = "noopener noreferrer";
+
+
+                const top = createElement("div", "featured-top");
+
+                const icon = createElement("span", "featured-icon");
+
+                const iconElement = createElement("i");
+
+                iconElement.className =
+                    profile.icon || "fa-solid fa-link";
+
+                icon.appendChild(iconElement);
+
+                const star = createElement(
+                    "i",
+                    "fa-solid fa-star featured-star"
+                );
+
+                top.append(icon, star);
+
+
+                const title = createElement(
+                    "h3",
+                    "",
+                    profile.name
+                );
+
+                const description = createElement(
+                    "p",
+                    "",
+                    profile.platform || ""
+                );
+
+                const link = createElement("span", "featured-link");
+
+                link.append(
+                    createElement("span", "", "Visit Profile"),
+                    createElement("i", "fa-solid fa-arrow-right")
+                );
+
+                card.append(top, title, description, link);
+
+                DOM.featuredGrid.appendChild(card);
+
+            });
+
+        }
+
+
+        /* =====================================
+           09. CATEGORY FILTERS
+        ===================================== */
+
+        function renderFilters() {
+
+            DOM.filterContainer.replaceChildren();
+
+            const allButton = createFilterButton(
+                "all",
+                "All Profiles",
+                "fa-solid fa-border-all"
+            );
+
+            DOM.filterContainer.appendChild(allButton);
+
+            profileData.categories.forEach(category => {
+
+                const button = createFilterButton(
+                    category.id,
+                    category.name,
+                    category.icon
+                );
+
+                DOM.filterContainer.appendChild(button);
+
+            });
+
+        }
+
+
+        function createFilterButton(id, name, iconName) {
+
+            const button = createElement("button", "filter-btn");
+
+            button.type = "button";
+
+            button.dataset.category = id;
+
+            if (activeCategory === id) {
+
+                button.classList.add("active");
+
+            }
+
+            const icon = createElement("i");
+
+            icon.className = iconName;
+
+            button.append(
+                icon,
+                createElement("span", "", name)
+            );
+
+            button.addEventListener("click", () => {
+
+                activeCategory = id;
+
+                renderFilters();
+
+                renderDirectory();
+
+            });
+
+            return button;
+
+        }
+
+
+        /* =====================================
+           10. DIRECTORY RENDERING
+        ===================================== */
+
+        function renderDirectory() {
+
+            DOM.directoryContent.replaceChildren();
+
+            let visibleTotal = 0;
+
+            const categories = profileData.categories;
+
+            categories.forEach(category => {
+
+                const matchingProfiles =
+                    profileData.profiles.filter(profile => {
+
+                        const categoryMatch =
+                            profile.category === category.id;
+
+                        const query =
+                            searchQuery.toLowerCase();
+
+                        const searchMatch =
+                            !query ||
+                            [
+                                profile.name,
+                                profile.platform,
+                                profile.description,
+                                profile.url
+                            ]
+                            .filter(Boolean)
+                            .join(" ")
+                            .toLowerCase()
+                            .includes(query);
+
+                        const filterMatch =
+                            activeCategory === "all" ||
+                            activeCategory === category.id;
+
+                        return (
+                            categoryMatch &&
+                            searchMatch &&
+                            filterMatch &&
+                            validUrl(profile.url)
+                        );
+
+                    });
+
+                if (!matchingProfiles.length) {
+
+                    return;
+
+                }
+
+                visibleTotal += matchingProfiles.length;
+
+
+                const section = createElement(
+                    "section",
+                    "category-section"
+                );
+
+
+                const heading = createElement(
+                    "div",
+                    "category-heading"
+                );
+
+                const left = createElement(
+                    "div",
+                    "category-title"
+                );
+
+
+                const categoryIcon = createElement(
+                    "span",
+                    "category-icon"
+                );
+
+                const iconElement = createElement("i");
+
+                iconElement.className =
+                    category.icon || "fa-solid fa-folder";
+
+                categoryIcon.appendChild(iconElement);
+
+
+                const textBox = createElement("div");
+
+                const title = createElement(
+                    "h3",
+                    "",
+                    category.name
+                );
+
+                const subtitle = createElement(
+                    "p",
+                    "",
+                    category.description || ""
+                );
+
+                textBox.append(title, subtitle);
+
+                left.append(categoryIcon, textBox);
+
+
+                const count = createElement(
+                    "span",
+                    "category-total",
+                    String(matchingProfiles.length).padStart(2, "0") +
+                    " LINKS"
+                );
+
+                heading.append(left, count);
+
+
+                const grid = createElement(
+                    "div",
+                    "profile-grid"
+                );
+
+                matchingProfiles.forEach(profile => {
+
+                    grid.appendChild(
+                        createProfileCard(profile)
+                    );
+
+                });
+
+
+                section.append(heading, grid);
+
+                DOM.directoryContent.appendChild(section);
+
+            });
+
+
+            DOM.resultCount.textContent =
+                visibleTotal +
+                (visibleTotal === 1 ? " profile" : " profiles");
+
+
+            if (visibleTotal === 0) {
+
+                DOM.directoryContent.style.display = "none";
+
+                DOM.emptyState.style.display = "block";
+
+            } else {
+
+                DOM.directoryContent.style.display = "block";
+
+                DOM.emptyState.style.display = "none";
+
+            }
+
+        }
+
+
+        /* =====================================
+           11. SEARCH
+        ===================================== */
+
+        DOM.searchInput.addEventListener("input", function () {
+
+            searchQuery = this.value.trim();
+
+            renderDirectory();
+
+        });
+
+
+        /* =====================================
+           12. SHARE PROFILE
+        ===================================== */
+
+        DOM.shareButton.addEventListener("click", async function () {
+
+            const shareData = {
+
+                title: document.title,
+
+                text: profileData.site.tagline,
+
+                url: window.location.href
+
+            };
+
+            try {
+
+                if (navigator.share) {
+
+                    await navigator.share(shareData);
+
+                } else if (navigator.clipboard) {
+
+                    await navigator.clipboard.writeText(
+                        window.location.href
+                    );
+
+                    this.innerHTML =
+                        '<i class="fa-solid fa-check"></i> Copied!';
+
+                    setTimeout(() => {
+
+                        this.innerHTML =
+                            '<i class="fa-solid fa-share-nodes"></i> Share Profile';
+
+                    }, 1800);
+
+                } else {
+
+                    window.prompt(
+                        "Copy profile link:",
+                        window.location.href
+                    );
+
+                }
+
+            } catch (error) {
+
+                if (error.name !== "AbortError") {
+
+                    console.error("Share error:", error);
+
+                }
+
+            }
+
+        });
+
+
+        /* =====================================
+           13. RETRY
+        ===================================== */
+
+        DOM.retryButton.addEventListener(
+            "click",
+            loadProfiles
+        );
+
+
+        /* =====================================
+           14. CURRENT YEAR
+        ===================================== */
+
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+
+
+        /* =====================================
+           15. INITIALIZE
+        ===================================== */
+
+        loadProfiles();
+
+    </script>
+
+</body>
+</html>

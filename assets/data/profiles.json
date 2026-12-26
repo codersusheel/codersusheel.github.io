@@ -1,0 +1,135 @@
+{
+  "site": {
+    "name": "Codersusheel",
+    "title": "Digital Identity Hub",
+    "owner": "Susheel Kumar Prajapati",
+    "username": "@codersusheel",
+    "role": "Full Stack Software Engineer",
+    "tagline": "One Identity. Multiple Platforms. One Digital Presence.",
+    "description": "Explore my official websites, developer profiles, social platforms and technology projects — all in one place.",
+    "organization": "Founder of Haproven Tech Community",
+    "location": "India",
+    "avatar": "https://haproid.netlify.app/assets/img/user/pro-susheel-01/susheel.webp",
+    "fallbackAvatar": "https://github.com/codersusheel.png",
+    "website": "https://codersusheel.github.io/",
+    "metaImage": "https://github.com/codersusheel.png"
+  },
+  "categories": [
+    {
+      "id": "websites",
+      "name": "Personal Websites",
+      "description": "My official websites and online portfolio.",
+      "icon": "fa-solid fa-globe"
+    },
+    {
+      "id": "developer",
+      "name": "Developer Profiles",
+      "description": "My coding identity and developer platforms.",
+      "icon": "fa-solid fa-code"
+    },
+    {
+      "id": "social",
+      "name": "Social Media",
+      "description": "Connect with me on social platforms.",
+      "icon": "fa-solid fa-share-nodes"
+    },
+    {
+      "id": "organizations",
+      "name": "Organizations & Projects",
+      "description": "My community, ecosystem and technology initiatives.",
+      "icon": "fa-solid fa-layer-group"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "personal-website",
+      "name": "Personal Website",
+      "platform": "codersusheel.xo.je",
+      "description": "My personal website and digital presence.",
+      "url": "https://codersusheel.xo.je/",
+      "category": "websites",
+      "icon": "fa-solid fa-house",
+      "featured": true
+    },
+    {
+      "id": "github-pages",
+      "name": "GitHub Pages",
+      "platform": "codersusheel.github.io",
+      "description": "My GitHub-hosted personal website.",
+      "url": "https://codersusheel.github.io/",
+      "category": "websites",
+      "icon": "fa-brands fa-github",
+      "featured": false
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio Website",
+      "platform": "codersusheel.netlify.app",
+      "description": "My portfolio and professional work.",
+      "url": "https://codersusheel.netlify.app/",
+      "category": "websites",
+      "icon": "fa-solid fa-laptop-code",
+      "featured": true
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "platform": "github.com/codersusheel",
+      "description": "My repositories, source code and development projects.",
+      "url": "https://github.com/codersusheel",
+      "category": "developer",
+      "icon": "fa-brands fa-github",
+      "featured": true
+    },
+    {
+      "id": "haproid",
+      "name": "HaproID",
+      "platform": "https://haproid.netlify.app/user/pro-susheel-01/",
+      "description": "My digital identity profile on the HaproID platform.",
+      "url": "https://haproid.netlify.app/user/pro-susheel-01/",
+      "category": "developer",
+      "icon": "fa-solid fa-id-card",
+      "featured": true
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "platform": "linkedin.com/in/codersusheel",
+      "description": "My professional profile and career updates.",
+      "url": "https://www.linkedin.com/in/codersusheel/",
+      "category": "social",
+      "icon": "fa-brands fa-linkedin-in",
+      "featured": true
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "platform": "@codersusheel",
+      "description": "My social profile and updates.",
+      "url": "https://www.instagram.com/codersusheel/",
+      "category": "social",
+      "icon": "fa-brands fa-instagram",
+      "featured": false
+    },
+    {
+      "id": "haproven",
+      "name": "Haproven",
+      "platform": "haproven.netlify.app",
+      "description": "Technology community, hackathons, projects and events.",
+      "url": "https://haproven.netlify.app/",
+      "category": "organizations",
+      "icon": "fa-solid fa-users",
+      "featured": true
+    },
+    {
+      "id": "haproven-github",
+      "name": "Haproven GitHub",
+      "platform": "github.com/haproven",
+      "description": "Haproven's repositories and community projects.",
+      "url": "https://github.com/haproven",
+      "category": "organizations",
+      "icon": "fa-brands fa-github",
+      "featured": false
+    }
+  ]
+}
