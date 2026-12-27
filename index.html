@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en-IN">
+<html lang="en">
 
 <head>
-
     <!-- ==========================================
      CODERSUSHEEL | SEO & HEAD CONFIGURATION
 ========================================== -->
@@ -175,12 +174,691 @@
 }
 </script>
 
-    <!-- ==========================================
-     END HEAD CONFIGURATION
-========================================== -->
-
-
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            color: #fff;
+            background:
+                radial-gradient(circle at top, #142b50, transparent 45%),
+                #080d18;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        /* ================= WELCOME SCREEN ================= */
+
+        .welcome-screen {
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            padding: 25px;
+            color: #fff;
+            background:
+                radial-gradient(ellipse at 50% 40%, #172c4d 0%, transparent 55%),
+                #080d18;
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .welcome-screen::before {
+            content: "";
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            background: #2563eb;
+            filter: blur(150px);
+            opacity: .13;
+            pointer-events: none;
+        }
+
+        .welcome-content {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 850px;
+            text-align: center;
+        }
+
+        .welcome-label {
+            color: #93c5fd;
+            font-size: 11px;
+            letter-spacing: 4px;
+            font-weight: 600;
+            margin-bottom: 55px;
+            opacity: 0;
+            animation: welcomeFade .8s ease .2s forwards;
+        }
+
+        .intro-animation {
+            position: relative;
+            min-height: 190px;
+        }
+
+        .intro-step {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            animation-duration: 2.2s;
+            animation-fill-mode: both;
+        }
+
+        .step-one {
+            animation-name: introOne;
+            animation-delay: .8s;
+        }
+
+        .step-two {
+            animation-name: introTwo;
+            animation-delay: 3s;
+        }
+
+        .step-three {
+            animation-name: introThree;
+            animation-delay: 5.2s;
+        }
+
+        .intro-small {
+            color: #94a3b8;
+            font-size: 11px;
+            letter-spacing: 4px;
+            margin-bottom: 17px;
+        }
+
+        .intro-step h1 {
+            font-size: clamp(30px, 6vw, 62px);
+            font-weight: 750;
+            letter-spacing: -2px;
+            line-height: 1.15;
+        }
+
+        .intro-step p {
+            margin-top: 17px;
+            color: #94a3b8;
+            font-size: 14px;
+            letter-spacing: .5px;
+        }
+
+        .blue-text {
+            color: #60a5fa;
+        }
+
+        .purple-text {
+            color: #c084fc;
+        }
+
+        .welcome-footer {
+            margin-top: 25px;
+            opacity: 0;
+            animation: welcomeFade 1s ease 7.2s forwards;
+        }
+
+        .intro-line {
+            width: 100px;
+            height: 2px;
+            margin: 0 auto 20px;
+            overflow: hidden;
+            background: #263750;
+        }
+
+        .intro-line span {
+            display: block;
+            width: 100%;
+            height: 100%;
+            background: #3b82f6;
+            transform: translateX(-100%);
+            animation: lineMove 1.5s ease 7.2s forwards;
+        }
+
+        .welcome-message {
+            color: #94a3b8;
+            font-size: 13px;
+            margin-bottom: 28px;
+        }
+
+        .enter-button {
+            position: relative;
+            min-width: 230px;
+            padding: 16px 45px 13px 25px;
+            border: 1px solid #3b82f6;
+            border-radius: 12px;
+            background: #2563eb;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .enter-button:hover {
+            background: #1d4ed8;
+            box-shadow: 0 0 35px #2563eb55;
+            transform: translateY(-3px);
+        }
+
+        .enter-button:disabled {
+            opacity: .7;
+            cursor: wait;
+        }
+
+        .button-icon {
+            position: absolute;
+            right: 18px;
+            top: 14px;
+            font-size: 19px;
+        }
+
+        .button-subtitle {
+            display: block;
+            margin-top: 6px;
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: #dbeafe;
+        }
+
+        .welcome-hint {
+            color: #64748b;
+            font-size: 11px;
+            margin-top: 18px;
+        }
+
+        .welcome-copyright {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            color: #475569;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        .welcome-screen.welcome-exit {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity .4s ease, visibility .4s ease;
+            pointer-events: none;
+        }
+
+        /* ================= ANIMATIONS ================= */
+
+        @keyframes introOne {
+            0% {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+
+            15%,
+            75% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(-25px);
+            }
+        }
+
+        @keyframes introTwo {
+            0% {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+
+            15%,
+            75% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(-25px);
+            }
+        }
+
+        @keyframes introThree {
+            0% {
+                opacity: 0;
+                transform: translateY(35px);
+            }
+
+            15%,
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes welcomeFade {
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes lineMove {
+            to {
+                transform: translateX(0);
+            }
+        }
+
+  
+        @media(prefers-reduced-motion: reduce) {
+
+            .intro-step,
+            .welcome-label,
+            .welcome-footer,
+            .intro-line span {
+                animation-duration: .01ms !important;
+                animation-delay: 0s !important;
+            }
+
+            .step-one,
+            .step-two {
+                display: none;
+            }
+
+            .step-three,
+            .welcome-footer {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= WELCOME INTRO ================= -->
+
+    <section class="welcome-screen" id="welcomeScreen">
+
+        <div class="welcome-content">
+
+            <div class="welcome-label">
+                WELCOME TO MY DIGITAL WORLD
+            </div>
+
+            <div class="intro-animation">
+
+                <div class="intro-step step-one">
+                    <span class="intro-small">HELLO, I'M</span>
+                    <h1>Susheel Kumar Prajapati</h1>
+                    <p>IT Student · Software Developer</p>
+                </div>
+
+                <div class="intro-step step-two">
+                    <span class="intro-small">KNOWN AS</span>
+                    <h1 class="blue-text">Codersusheel</h1>
+                    <p>Building practical digital experiences.</p>
+                </div>
+
+                <div class="intro-step step-three">
+                    <span class="intro-small">FOUNDER OF</span>
+                    <h1 class="purple-text">Haproven</h1>
+                    <p>Where Ideas Get Proven.</p>
+                </div>
+
+            </div>
+
+            <div class="welcome-footer">
+
+                <div class="intro-line">
+                    <span></span>
+                </div>
+
+                <p class="welcome-message">
+                    Ideas. Technology. Creativity. Possibilities.
+                </p>
+
+                <button class="enter-button" id="enterWebsite">
+                    <span id="enterText">Enter Website</span>
+                    <span class="button-icon">↗</span>
+                    <span class="button-subtitle">EXPLORE WITH MUSIC ♫</span>
+                </button>
+
+                <p class="welcome-hint" id="welcomeHint">
+                    Your experience is about to begin.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="welcome-copyright">
+            © 2026 Codersusheel
+        </div>
+
+    </section>
+
+
+    <!-- ================= MAIN WEBSITE ================= -->
+
+    <div id="mainWebsite" hidden>
+
+        <main class="player"></main>
+        <!-- <main class="player">
+
+            <div class="music-icon">♫</div>
+
+            <h1>Background Music</h1>
+
+            <p class="description">
+                Enjoy your music while exploring the website.
+            </p>
+
+            <div class="status" id="status">
+                Welcome — Enter the website to start music
+            </div>
+
+            <div class="progress-area">
+
+                <input type="range" id="progress" min="0" max="100" value="0" aria-label="Music progress">
+
+                <div class="time">
+                    <span id="currentTime">00:00</span>
+                    <span id="duration">00:00</span>
+                </div>
+
+            </div>
+
+            <div class="controls">
+
+                <button id="restartButton" title="Restart">
+                    ↺
+                </button>
+
+                <button class="play-btn" id="playButton">
+                    ▶ Play
+                </button>
+
+                <button id="pauseButton" title="Pause">
+                    Ⅱ
+                </button>
+
+            </div>
+
+            <div class="volume-area">
+
+                <label for="volume">Volume</label>
+
+                <input type="range" id="volume" min="0" max="1" step="0.01" value="0.7" aria-label="Music volume">
+
+            </div>
+
+            <div class="section-title">
+                Website Refresh Control
+            </div>
+
+            <div class="mode" id="modeBox">
+
+                <div class="mode-row">
+
+                    <div>
+                        <div class="mode-name" id="modeName">
+                            Visitor Mode
+                        </div>
+
+                        <div class="mode-description" id="modeDescription">
+                            Refresh shortcuts are blocked where supported.
+                        </div>
+                    </div>
+
+                    <button class="admin-btn" id="adminButton">
+                        Enable Admin
+                    </button>
+
+                </div>
+
+                <button class="refresh-btn" id="refreshButton">
+                    ⟳ Refresh Player
+                </button>
+
+            </div>
+
+            <p class="note" id="note">
+                Music is enabled only on the main page.
+            </p>
+
+        </main> -->
+
+
+
+           <section class="hero" aria-label="Susheel Kumar Prajapati profile">
+
+            <!-- ================= LEFT CONTENT ================= -->
+
+            <div class="hero-content">
+
+                <div class="brand">
+
+                    <div class="brand-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+
+                    <div class="brand-name">
+                        Codersusheel
+                    </div>
+
+                    <div class="brand-divider"></div>
+
+                    <div class="brand-tagline">
+                        BUILD &nbsp; • &nbsp; LEARN &nbsp; • &nbsp; GROW
+                    </div>
+
+                </div>
+
+                <p class="greeting">
+                    Hello, I'm
+                </p>
+
+                <h1>
+                    Susheel Kumar
+                    <span>
+                        Prajapati
+                        <span class="verified">
+                            <i class="fas fa-circle-check"></i>
+                        </span>
+                    </span>
+                </h1>
+
+                <div class="role">
+                    <i class="fas fa-code"></i>
+                    Full Stack Software Engineer
+                </div>
+
+                <p class="description">
+                    I am an IT student and developer focused on building
+                    practical web applications, APIs and technology projects.
+                    I enjoy turning ideas into useful digital solutions
+                    through continuous learning and development.
+                </p>
+
+                <p class="founder">
+                    <i class="fas fa-crown"></i>
+                    Founder of <span>Haproven</span> Tech Community
+                </p>
+
+                <!-- ACTION BUTTONS -->
+
+                <div class="actions">
+
+                    <a href="https://codersusheel.netlify.app/" class="btn btn-primary" target="_blank"
+                        rel="noopener noreferrer">
+
+                        <i class="fas fa-rocket"></i>
+                        Explore Portfolio
+                        <i class="fas fa-arrow-right"></i>
+
+                    </a>
+
+                    <a href="https://github.com/codersusheel" class="btn btn-outline" target="_blank"
+                        rel="noopener noreferrer">
+
+                        <i class="fab fa-github"></i>
+                        GitHub Profile
+
+                    </a>
+
+                </div>
+
+                <!-- SOCIAL LINKS -->
+
+                <div class="social-area">
+
+                    <div class="social">
+
+                        <!-- GitHub -->
+                        <a href="https://github.com/codersusheel" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/codersusheel/" target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/codersusheel/" target="_blank" rel="noopener noreferrer"
+                            aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+
+                        <!-- Phone -->
+                        <a href="tel:+911203664937" aria-label="Call Susheel">
+                            <i class="fas fa-phone"></i>
+                        </a>
+
+                        <!-- Share -->
+                        <button class="share-button" type="button" onclick="sharePage()" aria-label="Share profile">
+                            <i class="fas fa-share-nodes"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="social-caption">
+                        CODE • INNOVATE • INSPIRE
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ================= RIGHT VISUAL ================= -->
+
+            <div class="hero-visual">
+
+                <div class="visual-glow"></div>
+
+                <div class="visual-circle"></div>
+
+                <!-- Floating Technology Icons -->
+
+                <div class="tech-icon tech-one" aria-hidden="true">
+                    <i class="fab fa-react"></i>
+                </div>
+
+                <div class="tech-icon tech-two" aria-hidden="true">
+                    <i class="fab fa-js"></i>
+                </div>
+
+                <div class="tech-icon tech-three" aria-hidden="true">
+                    <i class="fas fa-code"></i>
+                </div>
+
+                <div class="tech-icon tech-four" aria-hidden="true">
+                    <i class="fab fa-node-js"></i>
+                </div>
+
+                <!-- REAL PROFILE PHOTO -->
+
+                <div class="portrait">
+
+                    <img src="/assets/img/background.png" alt="Susheel Kumar Prajapati - Codersusheel"
+                        fetchpriority="high" decoding="async">
+
+                </div>
+
+                <div class="signature">
+                    Susheel Kumar Prajapati
+                </div>
+
+            </div>
+
+        </section>
+    </div>
+
+
+
+      <script>
+
+        async function sharePage() {
+
+            const data = {
+                title: "Susheel Kumar Prajapati | Codersusheel",
+                text: "Full Stack Software Engineer | Founder of Haproven Tech Community.",
+                url: window.location.href
+            };
+
+            try {
+
+                if (navigator.share) {
+
+                    await navigator.share(data);
+
+                } else if (navigator.clipboard && window.isSecureContext) {
+
+                    await navigator.clipboard.writeText(data.url);
+
+                    alert("Profile link copied successfully!");
+
+                } else {
+
+                    window.prompt("Copy your profile link:", data.url);
+
+                }
+
+            } catch (error) {
+
+                if (error.name !== "AbortError") {
+                    console.error("Share error:", error);
+                }
+
+            }
+
+        }
+
+    </script>
+
+    <!-- ================= AUDIO ================= -->
+    <!-- Audio ko hidden mainWebsite ke bahar rakha gaya hai -->
+
+    <audio id="backgroundMusic" src="/assets/music/ilahi-licensed.mp3" preload="auto" loop>
+    </audio>
+
+
+     <style>
         /* =========================================
    CODERSUSHEEL - COMPLETE HERO CSS
    Premium Blue | Responsive | 100VH
@@ -1274,218 +1952,633 @@
         }
     </style>
 
-</head>
-
-<body>
-
-    <main>
-
-        <section class="hero" aria-label="Susheel Kumar Prajapati profile">
-
-            <!-- ================= LEFT CONTENT ================= -->
-
-            <div class="hero-content">
-
-                <div class="brand">
-
-                    <div class="brand-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-
-                    <div class="brand-name">
-                        Codersusheel
-                    </div>
-
-                    <div class="brand-divider"></div>
-
-                    <div class="brand-tagline">
-                        BUILD &nbsp; • &nbsp; LEARN &nbsp; • &nbsp; GROW
-                    </div>
-
-                </div>
-
-                <p class="greeting">
-                    Hello, I'm
-                </p>
-
-                <h1>
-                    Susheel Kumar
-                    <span>
-                        Prajapati
-                        <span class="verified">
-                            <i class="fas fa-circle-check"></i>
-                        </span>
-                    </span>
-                </h1>
-
-                <div class="role">
-                    <i class="fas fa-code"></i>
-                    Full Stack Software Engineer
-                </div>
-
-                <p class="description">
-                    I am an IT student and developer focused on building
-                    practical web applications, APIs and technology projects.
-                    I enjoy turning ideas into useful digital solutions
-                    through continuous learning and development.
-                </p>
-
-                <p class="founder">
-                    <i class="fas fa-crown"></i>
-                    Founder of <span>Haproven</span> Tech Community
-                </p>
-
-                <!-- ACTION BUTTONS -->
-
-                <div class="actions">
-
-                    <a href="https://codersusheel.netlify.app/" class="btn btn-primary" target="_blank"
-                        rel="noopener noreferrer">
-
-                        <i class="fas fa-rocket"></i>
-                        Explore Portfolio
-                        <i class="fas fa-arrow-right"></i>
-
-                    </a>
-
-                    <a href="https://github.com/codersusheel" class="btn btn-outline" target="_blank"
-                        rel="noopener noreferrer">
-
-                        <i class="fab fa-github"></i>
-                        GitHub Profile
-
-                    </a>
-
-                </div>
-
-                <!-- SOCIAL LINKS -->
-
-                <div class="social-area">
-
-                    <div class="social">
-
-                        <!-- GitHub -->
-                        <a href="https://github.com/codersusheel" target="_blank" rel="noopener noreferrer"
-                            aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-
-                        <!-- LinkedIn -->
-                        <a href="https://www.linkedin.com/in/codersusheel/" target="_blank" rel="noopener noreferrer"
-                            aria-label="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-
-                        <!-- Instagram -->
-                        <a href="https://www.instagram.com/codersusheel/" target="_blank" rel="noopener noreferrer"
-                            aria-label="Instagram">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-
-                        <!-- Phone -->
-                        <a href="tel:+911203664937" aria-label="Call Susheel">
-                            <i class="fas fa-phone"></i>
-                        </a>
-
-                        <!-- Share -->
-                        <button class="share-button" type="button" onclick="sharePage()" aria-label="Share profile">
-                            <i class="fas fa-share-nodes"></i>
-                        </button>
-
-                    </div>
-
-                    <div class="social-caption">
-                        CODE • INNOVATE • INSPIRE
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- ================= RIGHT VISUAL ================= -->
-
-            <div class="hero-visual">
-
-                <div class="visual-glow"></div>
-
-                <div class="visual-circle"></div>
-
-                <!-- Floating Technology Icons -->
-
-                <div class="tech-icon tech-one" aria-hidden="true">
-                    <i class="fab fa-react"></i>
-                </div>
-
-                <div class="tech-icon tech-two" aria-hidden="true">
-                    <i class="fab fa-js"></i>
-                </div>
-
-                <div class="tech-icon tech-three" aria-hidden="true">
-                    <i class="fas fa-code"></i>
-                </div>
-
-                <div class="tech-icon tech-four" aria-hidden="true">
-                    <i class="fab fa-node-js"></i>
-                </div>
-
-                <!-- REAL PROFILE PHOTO -->
-
-                <div class="portrait">
-
-                    <img src="/assets/img/background.png" alt="Susheel Kumar Prajapati - Codersusheel"
-                        fetchpriority="high" decoding="async">
-
-                </div>
-
-                <div class="signature">
-                    Susheel Kumar Prajapati
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- ================= SHARE FUNCTION ================= -->
+    <!-- ================= SINGLE MUSIC SCRIPT ================= -->
 
     <script>
 
-        async function sharePage() {
+        /* =====================================================
+           CODERSUSHEEL — SMART BACKGROUND MUSIC SYSTEM
+           Main Page Only | Active Tab Playback
+           Player UI is completely optional
+        ===================================================== */
 
-            const data = {
-                title: "Susheel Kumar Prajapati | Codersusheel",
-                text: "Full Stack Software Engineer | Founder of Haproven Tech Community.",
-                url: window.location.href
+        (() => {
+            "use strict";
+
+            /* =====================================
+               1. CONFIGURATION
+            ===================================== */
+
+            const MAIN_PAGE_PATH = "/";
+
+            const isMainPage =
+                location.pathname === MAIN_PAGE_PATH ||
+                /\/index\.html$/i.test(location.pathname);
+
+            const MUSIC_SOURCE = "/assets/music/ilahi-licensed.mp3";
+
+            const STORAGE = {
+                position: "smart_music_position",
+                volume: "smart_music_volume",
+                admin: "smart_music_admin"
             };
 
-            try {
+            /* =====================================
+               2. ELEMENT HELPER
+            ===================================== */
 
-                if (navigator.share) {
+            const $ = id => document.getElementById(id);
 
-                    await navigator.share(data);
+            const welcomeScreen = $("welcomeScreen");
+            const mainWebsite = $("mainWebsite");
+            const enterWebsite = $("enterWebsite");
+            const enterText = $("enterText");
+            const welcomeHint = $("welcomeHint");
 
-                } else if (navigator.clipboard && window.isSecureContext) {
+            const audio = $("backgroundMusic");
 
-                    await navigator.clipboard.writeText(data.url);
+            // All player controls are optional.
+            const playButton = $("playButton");
+            const pauseButton = $("pauseButton");
+            const restartButton = $("restartButton");
+            const progress = $("progress");
+            const volume = $("volume");
 
-                    alert("Profile link copied successfully!");
+            const status = $("status");
+            const currentTime = $("currentTime");
+            const duration = $("duration");
+
+            const refreshButton = $("refreshButton");
+            const adminButton = $("adminButton");
+            const modeBox = $("modeBox");
+            const modeName = $("modeName");
+            const modeDescription = $("modeDescription");
+            const note = $("note");
+
+            /* =====================================
+               3. REQUIRED ELEMENT CHECK
+            ===================================== */
+
+            if (!welcomeScreen || !mainWebsite || !enterWebsite || !audio) {
+                console.error(
+                    "Music system: Welcome, main content or audio element missing."
+                );
+                return;
+            }
+
+            /* =====================================
+               4. STATE
+            ===================================== */
+
+            let entered = false;
+            let wantsPlayback = false;
+            let pausedByVisibility = false;
+            let seeking = false;
+            let entering = false;
+
+            let adminMode =
+                sessionStorage.getItem(STORAGE.admin) === "true";
+
+            /* =====================================
+               5. HELPERS
+            ===================================== */
+
+            function setStatus(message) {
+                if (status) {
+                    status.textContent = message;
+                }
+            }
+
+            function formatTime(seconds) {
+                if (!Number.isFinite(seconds) || seconds < 0) {
+                    return "00:00";
+                }
+
+                const min = Math.floor(seconds / 60);
+                const sec = Math.floor(seconds % 60);
+
+                return (
+                    String(min).padStart(2, "0") +
+                    ":" +
+                    String(sec).padStart(2, "0")
+                );
+            }
+
+            function savePosition() {
+                try {
+                    if (Number.isFinite(audio.currentTime)) {
+                        localStorage.setItem(
+                            STORAGE.position,
+                            String(audio.currentTime)
+                        );
+                    }
+                } catch (error) {
+                    console.warn("Position save failed:", error);
+                }
+            }
+
+            function getSavedPosition() {
+                const value = Number(
+                    localStorage.getItem(STORAGE.position) || 0
+                );
+
+                return Number.isFinite(value) && value > 0
+                    ? value
+                    : 0;
+            }
+
+            function updatePlayerDisplay() {
+                if (currentTime) {
+                    currentTime.textContent =
+                        formatTime(audio.currentTime);
+                }
+
+                if (duration) {
+                    duration.textContent =
+                        formatTime(audio.duration);
+                }
+
+                if (
+                    progress &&
+                    audio.duration > 0 &&
+                    !seeking
+                ) {
+                    progress.value =
+                        (audio.currentTime / audio.duration) * 100;
+                }
+            }
+
+            /* =====================================
+               6. AUDIO CONFIGURATION
+            ===================================== */
+
+            audio.loop = true;
+            audio.preload = "auto";
+
+            if (!audio.getAttribute("src")) {
+                audio.src = MUSIC_SOURCE;
+            }
+
+            const savedVolume =
+                localStorage.getItem(STORAGE.volume);
+
+            audio.volume = savedVolume !== null
+                ? Math.min(1, Math.max(0, Number(savedVolume)))
+                : 0.7;
+
+            if (volume) {
+                volume.value = audio.volume;
+            }
+
+            /* =====================================
+               7. RESTORE MUSIC POSITION
+            ===================================== */
+
+            function restorePosition() {
+                if (
+                    !Number.isFinite(audio.duration) ||
+                    audio.duration <= 0
+                ) {
+                    return;
+                }
+
+                const saved = getSavedPosition();
+
+                if (saved > 0 && saved < audio.duration) {
+                    audio.currentTime = saved;
+                }
+
+                updatePlayerDisplay();
+            }
+
+            audio.addEventListener("loadedmetadata", () => {
+                restorePosition();
+            });
+
+            /* =====================================
+               8. PLAY MUSIC
+            ===================================== */
+
+            async function playMusic() {
+
+                if (!isMainPage) {
+                    setStatus("Music is available only on the main page.");
+                    return;
+                }
+
+                if (!entered) {
+                    setStatus("Enter the website first.");
+                    return;
+                }
+
+                if (document.hidden) {
+                    setStatus("Switch to the main page tab to play music.");
+                    return;
+                }
+
+                wantsPlayback = true;
+                pausedByVisibility = false;
+
+                try {
+                    await audio.play();
+
+                    setStatus("♫ Music is playing");
+
+                } catch (error) {
+                    setStatus("Click Play to start music.");
+
+                    console.warn("Music playback failed:", error);
+                }
+            }
+
+            /* =====================================
+               9. PAUSE MUSIC
+            ===================================== */
+
+            function pauseMusic() {
+                wantsPlayback = false;
+                pausedByVisibility = false;
+
+                audio.pause();
+
+                savePosition();
+
+                setStatus("Music paused");
+            }
+
+            /* =====================================
+               10. ENTER WEBSITE
+            ===================================== */
+
+            enterWebsite.addEventListener("click", async () => {
+
+                if (entering || entered || !isMainPage) {
+                    return;
+                }
+
+                entering = true;
+                entered = true;
+
+                enterWebsite.disabled = true;
+
+                if (enterText) {
+                    enterText.textContent = "Opening Website...";
+                }
+
+                // Show main content.
+                mainWebsite.hidden = false;
+
+                // Hide welcome screen.
+                welcomeScreen.classList.add("welcome-exit");
+
+                // Start music from the user's click.
+                wantsPlayback = true;
+
+                try {
+                    await audio.play();
+
+                    setStatus("♫ Music is playing");
+
+                    if (welcomeHint) {
+                        welcomeHint.textContent =
+                            "Music started successfully.";
+                    }
+
+                } catch (error) {
+                    wantsPlayback = false;
+
+                    setStatus("Music could not start. Check the audio file.");
+
+                    if (welcomeHint) {
+                        welcomeHint.textContent =
+                            "Website opened. Music could not start.";
+                    }
+
+                    console.warn("Initial playback failed:", error);
+                }
+
+                setTimeout(() => {
+                    if (welcomeScreen.isConnected) {
+                        welcomeScreen.remove();
+                    }
+                }, 450);
+            });
+
+            /* =====================================
+               11. OPTIONAL PLAY / PAUSE BUTTONS
+            ===================================== */
+
+            if (playButton) {
+                playButton.addEventListener("click", playMusic);
+            }
+
+            if (pauseButton) {
+                pauseButton.addEventListener("click", pauseMusic);
+            }
+
+            if (restartButton) {
+                restartButton.addEventListener("click", () => {
+                    audio.currentTime = 0;
+                    savePosition();
+                    playMusic();
+                });
+            }
+
+            /* =====================================
+               12. OPTIONAL VOLUME CONTROL
+            ===================================== */
+
+            if (volume) {
+                volume.addEventListener("input", () => {
+
+                    audio.volume = Number(volume.value);
+
+                    localStorage.setItem(
+                        STORAGE.volume,
+                        String(audio.volume)
+                    );
+                });
+            }
+
+            /* =====================================
+               13. OPTIONAL PROGRESS CONTROL
+            ===================================== */
+
+            if (progress) {
+
+                progress.addEventListener("input", () => {
+                    seeking = true;
+                });
+
+                progress.addEventListener("change", () => {
+
+                    if (audio.duration > 0) {
+                        audio.currentTime =
+                            (Number(progress.value) / 100) *
+                            audio.duration;
+                    }
+
+                    seeking = false;
+                    savePosition();
+                });
+            }
+
+            /* =====================================
+               14. AUDIO EVENTS
+            ===================================== */
+
+            audio.addEventListener("timeupdate", () => {
+                updatePlayerDisplay();
+                savePosition();
+            });
+
+            audio.addEventListener("play", () => {
+                if (playButton) {
+                    playButton.textContent = "Ⅱ Playing";
+                }
+
+                setStatus("♫ Music is playing");
+            });
+
+            audio.addEventListener("pause", () => {
+                if (playButton) {
+                    playButton.textContent = "▶ Play";
+                }
+            });
+
+            audio.addEventListener("ended", () => {
+                if (audio.loop) return;
+
+                wantsPlayback = false;
+                setStatus("Music ended");
+            });
+
+            audio.addEventListener("error", () => {
+                wantsPlayback = false;
+
+                setStatus(
+                    "Audio file error: Check " + MUSIC_SOURCE
+                );
+
+                console.error("Audio loading error:", audio.error);
+            });
+
+            /* =====================================
+               15. ACTIVE TAB SYSTEM
+               Hidden Tab = Pause
+               Active Tab = Resume
+            ===================================== */
+
+            document.addEventListener("visibilitychange", async () => {
+
+                if (!isMainPage || !entered) {
+                    return;
+                }
+
+                if (document.hidden) {
+
+                    if (wantsPlayback && !audio.paused) {
+
+                        pausedByVisibility = true;
+
+                        audio.pause();
+
+                        savePosition();
+
+                        setStatus("Music paused — another tab is active");
+                    }
+
+                    return;
+                }
+
+                if (pausedByVisibility && wantsPlayback) {
+
+                    pausedByVisibility = false;
+
+                    try {
+                        await audio.play();
+
+                        setStatus("♫ Music resumed");
+
+                    } catch (error) {
+                        setStatus("Click Play to resume music.");
+
+                        console.warn("Music resume failed:", error);
+                    }
+                }
+            });
+
+            /* =====================================
+               16. VISITOR / ADMIN MODE
+            ===================================== */
+
+            function updateMode() {
+
+                if (adminMode) {
+
+                    if (modeName) {
+                        modeName.textContent = "Admin Update Mode";
+                    }
+
+                    if (modeDescription) {
+                        modeDescription.textContent =
+                            "Real page refresh is enabled.";
+                    }
+
+                    if (adminButton) {
+                        adminButton.textContent = "Disable Admin";
+                    }
+
+                    if (refreshButton) {
+                        refreshButton.textContent = "⟳ Reload Website";
+                    }
+
+                    if (modeBox) {
+                        modeBox.classList.add("admin-active");
+                    }
+
+                    if (note) {
+                        note.textContent =
+                            "Admin Mode allows real page reload.";
+                    }
 
                 } else {
 
-                    window.prompt("Copy your profile link:", data.url);
+                    if (modeName) {
+                        modeName.textContent = "Visitor Mode";
+                    }
 
+                    if (modeDescription) {
+                        modeDescription.textContent =
+                            "Refresh shortcuts are blocked where supported.";
+                    }
+
+                    if (adminButton) {
+                        adminButton.textContent = "Enable Admin";
+                    }
+
+                    if (refreshButton) {
+                        refreshButton.textContent = "⟳ Refresh Player";
+                    }
+
+                    if (modeBox) {
+                        modeBox.classList.remove("admin-active");
+                    }
+
+                    if (note) {
+                        note.textContent =
+                            "Player refresh does not reload the page.";
+                    }
                 }
-
-            } catch (error) {
-
-                if (error.name !== "AbortError") {
-                    console.error("Share error:", error);
-                }
-
             }
 
-        }
+            if (adminButton) {
+                adminButton.addEventListener("click", () => {
+
+                    adminMode = !adminMode;
+
+                    sessionStorage.setItem(
+                        STORAGE.admin,
+                        String(adminMode)
+                    );
+
+                    updateMode();
+                });
+            }
+
+            /* =====================================
+               17. REFRESH SHORTCUT PROTECTION
+            ===================================== */
+
+            document.addEventListener("keydown", event => {
+
+                if (adminMode) return;
+
+                const key = event.key.toLowerCase();
+
+                const isRefresh =
+                    key === "f5" ||
+                    (
+                        (event.ctrlKey || event.metaKey) &&
+                        key === "r"
+                    );
+
+                if (isRefresh) {
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                    setStatus("Refresh is locked in Visitor Mode.");
+                }
+
+            }, true);
+
+            /* =====================================
+               18. CUSTOM REFRESH BUTTON
+            ===================================== */
+
+            if (refreshButton) {
+                refreshButton.addEventListener("click", () => {
+
+                    savePosition();
+
+                    if (adminMode) {
+                        location.reload();
+                        return;
+                    }
+
+                    updatePlayerDisplay();
+
+                    setStatus(
+                        audio.paused
+                            ? "Player refreshed — Music is paused"
+                            : "Player refreshed — Music is playing"
+                    );
+                });
+            }
+
+            /* =====================================
+               19. NON-MAIN PAGE PROTECTION
+            ===================================== */
+
+            if (!isMainPage) {
+
+                wantsPlayback = false;
+
+                audio.pause();
+                audio.removeAttribute("src");
+                audio.load();
+
+                return;
+            }
+
+            /* =====================================
+               20. INITIALIZATION
+            ===================================== */
+
+            updateMode();
+
+            // No automatic playback on fresh page load.
+            // User must click Enter Website first.
+            entered = false;
+            wantsPlayback = false;
+            pausedByVisibility = false;
+
+            audio.pause();
+
+            mainWebsite.hidden = true;
+
+            setStatus("Welcome — Enter the website to start music.");
+
+            /* =====================================
+               21. PAGE EXIT
+            ===================================== */
+
+            window.addEventListener("pagehide", () => {
+                savePosition();
+                audio.pause();
+            });
+
+        })();
 
     </script>
 
