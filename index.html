@@ -578,9 +578,18 @@
         </div>
 
         <!-- COPYRIGHT -->
-        <div class="welcome-copyright">
-            <span>© 2027 codersusheel</span>
+        <div class="welcome-copyright copyright">
+            © <span id="currentYear">2026</span> Codersusheel
+
         </div>
+
+
+
+        <script>
+            // Automatically update copyright year
+            document.getElementById("currentYear").textContent =
+                new Date().getFullYear();
+        </script>
 
     </section>
 
@@ -659,28 +668,25 @@
 
                 <!-- ACTION BUTTONS -->
 
+
                 <div class="actions">
 
-                    <a href="https://codersusheel.netlify.app/" class="btn btn-primary" target="_blank"
-                        rel="noopener noreferrer">
-
-                        <i class="fas fa-rocket"></i>
-                        Explore Portfolio
+                    <!-- About Me -->
+                    <a href="/about/" class="btn btn-primary">
+                        <i class="fas fa-user"></i>
+                        About Me
                         <i class="fas fa-arrow-right"></i>
-
                     </a>
 
-                    <a href="https://github.com/codersusheel" class="btn btn-outline" target="_blank"
+                    <!-- Haproven -->
+                    <a href="https://haproven.netlify.app/" class="btn btn-outline" target="_blank"
                         rel="noopener noreferrer">
-
-                        <i class="fab fa-github"></i>
-                        GitHub Profile
-
+                        <i class="fas fa-globe"></i>
+                        Haproven
                     </a>
 
                 </div>
 
-                <!-- SOCIAL LINKS -->
 
                 <div class="social-area">
 
@@ -709,6 +715,12 @@
                             <i class="fas fa-phone"></i>
                         </a>
 
+                        <!-- WhatsApp -->
+                        <a href="https://wa.me/919122704118" target="_blank" rel="noopener noreferrer"
+                            aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+
                         <!-- Share -->
                         <button class="share-button" type="button" onclick="sharePage()" aria-label="Share profile">
                             <i class="fas fa-share-nodes"></i>
@@ -721,6 +733,7 @@
                     </div>
 
                 </div>
+
 
             </div>
 

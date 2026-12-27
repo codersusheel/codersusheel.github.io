@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+
+    <!-- BASIC META -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Susheel Kumar Prajapati | Codersusheel</title>
+
+    <meta name="description"
+        content="Learn about Susheel Kumar Prajapati (Codersusheel), his education, coding journey, software development experience, projects and community initiatives.">
+
+    <meta name="author" content="Susheel Kumar Prajapati">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f5f8ff">
+
+    <!-- CANONICAL -->
+    <link rel="canonical" href="https://codersusheel.netlify.app/about/">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="https://github.com/codersusheel.png">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:site_name" content="Codersusheel">
+
+    <meta property="og:title" content="About Susheel Kumar Prajapati | Codersusheel">
+
+    <meta property="og:description"
+        content="Explore my education, coding journey, professional experience, projects and community contributions.">
+
+    <meta property="og:url" content="https://codersusheel.netlify.app/about/">
+
+    <meta property="og:image" content="https://github.com/codersusheel.png">
+
+    <meta property="og:image:alt" content="Susheel Kumar Prajapati - Codersusheel">
+
+    <meta property="profile:first_name" content="Susheel">
+    <meta property="profile:last_name" content="Prajapati">
+
+    <!-- TWITTER / X -->
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:title" content="About Susheel Kumar Prajapati | Codersusheel">
+
+    <meta name="twitter:description"
+        content="Discover my journey in technology, software development, projects and community initiatives.">
+
+    <meta name="twitter:image" content="https://github.com/codersusheel.png">
+
+    <meta name="twitter:image:alt" content="Susheel Kumar Prajapati - Codersusheel">
+
+
+
+    <style>
+        :root {
+            --bg: #0f172a;
+            --surface: #111c32;
+            --text: #f1f5f9;
+            --muted: #a1adbf;
+            --blue: #2563eb;
+            --purple: #bc1be7;
+            --border: rgba(148, 163, 184, 0.16);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg);
+            background-size: 48px 48px;
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.8;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .about-container {
+            width: min(1180px, 90%);
+            margin: auto;
+        }
+
+        /* HERO */
+
+        .about-hero {
+            padding: 100px 0 65px;
+        }
+
+        .hero-label {
+            color: #60a5fa;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .about-hero h1 {
+            font-size: clamp(36px, 6vw, 68px);
+            line-height: 1.15;
+            max-width: 850px;
+            letter-spacing: -2px;
+            margin-bottom: 24px;
+        }
+
+        .about-hero h1 span {
+            color: #60a5fa;
+        }
+
+        .hero-description {
+            color: var(--muted);
+            font-size: 17px;
+            max-width: 850px;
+            line-height: 1.9;
+        }
+
+        /* PROFILE */
+
+        .profile-info {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        .profile-info img {
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--border);
+        }
+
+        .profile-details strong {
+            display: block;
+            font-size: 16px;
+        }
+
+        .profile-details span {
+            display: block;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* STORY SECTIONS */
+
+        .story {
+            padding: 40px 0;
+        }
+
+        .story-row {
+            display: grid;
+            grid-template-columns: 30% 70%;
+            gap: 35px;
+            padding: 42px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .story-heading {
+            position: sticky;
+            top: 35px;
+            align-self: start;
+        }
+
+        .story-number {
+            color: #60a5fa;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .story-heading h2 {
+            font-size: 25px;
+            line-height: 1.4;
+            margin-top: 12px;
+        }
+
+        .story-content h3 {
+            font-size: 27px;
+            line-height: 1.4;
+            margin-bottom: 18px;
+        }
+
+        .story-content p {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 17px;
+        }
+
+        .story-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .highlight {
+            color: #93c5fd;
+            font-weight: 600;
+        }
+
+        /* DETAILS */
+
+        .detail-list {
+            display: grid;
+            gap: 14px;
+            margin-top: 22px;
+        }
+
+        .detail-item {
+            padding: 18px 20px;
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+        }
+
+        .detail-item strong {
+            display: block;
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        .detail-item span {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* HAPROVEN */
+
+        .haproven-name {
+            color: var(--purple);
+        }
+
+        /* FOOTER */
+
+        .about-footer {
+            padding: 65px 0;
+            text-align: center;
+        }
+
+        .about-footer h2 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .about-footer p {
+            color: var(--muted);
+            margin-bottom: 25px;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .footer-links a {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            font-size: 13px;
+            transition: 0.25s;
+        }
+
+        .footer-links a:hover {
+            border-color: var(--blue);
+            color: #93c5fd;
+        }
+
+        .copyright {
+            border-top: 1px solid var(--border);
+            padding: 22px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 700px) {
+
+            .about-hero {
+                padding: 65px 0 35px;
+            }
+
+            .about-hero h1 {
+                letter-spacing: -1px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .story {
+                padding: 10px 0;
+            }
+
+            .story-row {
+                grid-template-columns: 1fr;
+                gap: 15px;
+                padding: 30px 0;
+            }
+
+            .story-heading {
+                position: static;
+            }
+
+            .story-heading h2 {
+                font-size: 21px;
+            }
+
+            .story-content h3 {
+                font-size: 23px;
+            }
+
+            .story-content p {
+                font-size: 14px;
+            }
+
+            .about-footer h2 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <main class="about-container">
+
+        <!-- ================= HERO ================= -->
+
+
+        <header class="about-hero">
+
+            <div class="hero-label">ABOUT ME · MY JOURNEY · MY WORK</div>
+
+            <h1>
+                From Learning to
+                <span>Building Digital Experiences</span>
+            </h1>
+
+            <p class="hero-description">
+                I am Susheel Kumar Prajapati, known online as Codersusheel.
+                I am an IT student, software developer, independent builder
+                and Founder of Haproven. My journey combines technology,
+                practical learning, digital product development and community
+                initiatives. I enjoy turning ideas into useful digital
+                experiences while continuously learning, building and improving.
+            </p>
+
+            <div class="profile-info">
+
+                <img src="https://haproid.netlify.app/assets/img/user/pro-susheel-01/susheel.webp"
+                    alt="Susheel Kumar Prajapati - Codersusheel">
+
+                <div class="profile-details">
+                    <strong>Susheel Kumar Prajapati</strong>
+                    <span>Codersusheel · Founder of Haproven</span>
+                    <span>IT Student · Software Developer</span>
+                    <span>Last updated: 27 December 2026</span>
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ================= STORY ================= -->
+
+        <section class="story">
+
+
+            <!-- 01 INTRODUCTION -->
+
+
+            <article class="story-row" id="introduction">
+
+                <div class="story-heading">
+                    <span class="story-number">01 — INTRODUCTION</span>
+                    <h2>My Introduction</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <h3>Who I Am</h3>
+
+                    <p>
+                        I am <span class="highlight">Susheel Kumar Prajapati</span>,
+                        an IT student, software developer and independent builder.
+                        I enjoy exploring technology, understanding real-world
+                        problems and turning ideas into practical solutions.
+                    </p>
+
+                    <p>
+                        My interests include web development, digital platforms,
+                        software projects and emerging technologies. I believe
+                        in learning through experimentation, building real projects
+                        and improving my skills with every experience.
+                    </p>
+
+                    <p>
+                        Beyond development, I enjoy working with people, sharing
+                        ideas and taking part in activities that create learning
+                        opportunities. These experiences have helped me develop
+                        a practical approach to teamwork, communication and
+                        problem-solving.
+                    </p>
+
+                    <p>
+                        Through <span class="highlight">Codersusheel</span>,
+                        I continue my independent development journey, while
+                        <span class="highlight">Haproven</span> represents my
+                        initiative to bring technology, projects, events and
+                        communities together.
+                    </p>
+
+                    <p>
+                        My focus is simple: keep learning, take initiative,
+                        build meaningful things and create a positive impact
+                        through technology.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- 02 EDUCATION -->
+
+            <article class="story-row" id="education">
+
+                <div class="story-heading">
+                    <span class="story-number">02 — EDUCATION</span>
+                    <h2>My Education</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <h3>Learning and Growing</h3>
+
+                    <p>
+                        My educational journey has played an important role in
+                        developing my interest in computers, technology and
+                        software development. I completed my school education
+                        in Bihar and later continued towards higher education
+                        in the IT field.
+                    </p>
+
+                    <div class="detail-list">
+
+                        <div class="detail-item">
+                            <strong>Bachelor of Computer Applications (BCA)</strong>
+                            <span>Amity University Online · 2025 – Present</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Senior Secondary Education — Class 12</strong>
+                            <span>H/S Khairwa, Bihar · 2024 · PCM</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Secondary Education — Class 10</strong>
+                            <span>S.J. High School, Khairwa Bishnupur, Bihar · 2022</span>
+                        </div>
+
+                    </div>
+
+                    <p>
+                        My academic journey also included an earlier period of
+                        study at IMS Noida. Due to challenges with fees and the
+                        education loan process, I had to change my academic
+                        direction. I continued pursuing my BCA through
+                        Amity University Online.
+                    </p>
+
+                    <p>
+                        These experiences taught me to adapt, continue learning
+                        and work towards my goals even when the path changes.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- 03 CODING JOURNEY -->
+
+            <article class="story-row" id="coding-journey">
+
+                <div class="story-heading">
+                    <span class="story-number">03 — DEVELOPMENT</span>
+                    <h2>My Coding Journey</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <h3>Curiosity Turned into Development</h3>
+
+                    <p>
+                        My interest in technology started with curiosity about
+                        electronic gadgets, computers and the internet. I enjoyed
+                        exploring things through YouTube and gradually became
+                        interested in understanding how websites and digital
+                        platforms were created.
+                    </p>
+
+                    <p>
+                        After completing Class 10, an experience in Patna helped
+                        introduce me to the world of coding. Seeing someone I
+                        knew, Deepak Bhaiji, achieve success in a hackathon
+                        motivated me to explore technology and start learning
+                        website development.
+                    </p>
+
+                    <p>
+                        I initially learned through online tutorials, experiments
+                        and no-code tools. Instead of waiting until I knew
+                        everything, I started trying ideas and learning from
+                        the results.
+                    </p>
+
+                    <h3>My First Website Experiments</h3>
+
+                    <p>
+                        One of my early experiments was a movie-related website.
+                        As I learned more about copyright and content rights,
+                        I understood the importance of creating projects
+                        responsibly and discontinued that experiment.
+                    </p>
+
+                    <p>
+                        I also explored ideas such as finding event photographs
+                        through face-based search. These early experiments
+                        helped me understand that every idea needs technical
+                        knowledge, responsible implementation and practical
+                        planning.
+                    </p>
+
+                    <h3>Learning Through Projects</h3>
+
+                    <p>
+                        Today, I mainly work with web technologies such as
+                        <span class="highlight">HTML, CSS, JavaScript, PHP,
+                            JSON and REST APIs</span>. I am also exploring databases,
+                        backend concepts, deployment and other technologies
+                        through practical projects.
+                    </p>
+
+                    <p>
+                        Every project gives me an opportunity to improve my
+                        problem-solving, code organisation, responsive design
+                        and understanding of real-world development.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- 04 PROFESSIONAL EXPERIENCE -->
+
+            <article class="story-row" id="experience">
+
+                <div class="story-heading">
+                    <span class="story-number">04 — EXPERIENCE</span>
+                    <h2>Professional Journey</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <h3>From Learning to Practical Work</h3>
+
+                    <p>
+                        My professional journey combines frontend development,
+                        independent project building and technology leadership.
+                        I value practical experience because it helps me
+                        understand how development work is planned,
+                        implemented and improved.
+                    </p>
+
+                    <div class="detail-list">
+
+                        <div class="detail-item">
+                            <strong>Founder & CEO — Haproven</strong>
+                            <span>Technology Community · 2026 – Present</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Front-End Developer Intern — Teonvo</strong>
+                            <span>Remote · October 2024 – June 2025</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Independent Web Developer — Codersusheel</strong>
+                            <span>Independent Projects · 2024 – Present</span>
+                        </div>
+
+                    </div>
+
+                    <h3>Frontend Internship</h3>
+
+                    <p>
+                        During my internship at Teonvo, I gained practical
+                        exposure to frontend development and website interfaces.
+                        I worked on understanding responsive layouts,
+                        interface structure, styling and frontend development
+                        workflows.
+                    </p>
+
+                    <p>
+                        This experience helped strengthen my foundation in
+                        HTML, CSS and JavaScript while improving my attention
+                        to layout consistency and user experience.
+                    </p>
+
+                    <h3>Independent Development</h3>
+
+                    <p>
+                        Alongside professional learning, I have continued
+                        developing independent websites, digital platforms
+                        and developer-focused projects under the Codersusheel
+                        identity.
+                    </p>
+
+                    <p>
+                        My independent work gives me opportunities to explore
+                        ideas, experiment with technologies and take
+                        responsibility for planning, development and
+                        continuous improvements.
+                    </p>
+
+
+
+                </div>
+
+            </article>
+
+
+            <!-- 05 HAPROVEN -->
+
+            <article class="story-row" id="haproven">
+
+                <div class="story-heading">
+                    <span class="story-number">05 — FOUNDER</span>
+                    <h2>Building Haproven</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <h3>
+                        <span class="haproven-name">Haproven</span> —
+                        Where Ideas Get Proven
+                    </h3>
+
+                    <p>
+                        Haproven is a technology community and growing digital
+                        ecosystem that I started to bring ideas, projects,
+                        events and technology enthusiasts together.
+                    </p>
+
+                    <p>
+                        The idea behind Haproven is to create a space where
+                        learners, developers and creators can discover
+                        opportunities, participate in activities, build
+                        projects and learn from one another.
+                    </p>
+
+                    <p>
+                        Its key areas are built around four pillars:
+                        <span class="highlight">
+                            Hackathons, Projects, Events and Technology Tools.
+                        </span>
+                    </p>
+
+                    <h3>My Role as Founder</h3>
+
+                    <p>
+                        As the Founder of Haproven, I work on its direction,
+                        digital platforms, project planning, website
+                        development and community initiatives.
+                    </p>
+
+                    <p>
+                        My responsibilities include organising ideas,
+                        developing web experiences, improving platform
+                        usability, maintaining project information and
+                        exploring ways to make the ecosystem more useful.
+                    </p>
+
+                    <p>
+                        Haproven is a long-term learning and building journey
+                        for me. I am developing it step by step, focusing
+                        on practical solutions, meaningful participation
+                        and sustainable growth.
+                    </p>
+
+                    <div class="detail-list">
+
+                        <div class="detail-item">
+                            <strong>Organisation</strong>
+                            <span>Haproven</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Role</strong>
+                            <span>Founder & CEO · 2026 – Present</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Focus</strong>
+                            <span>Technology · Projects · Events · Community</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Website</strong>
+                            <span>
+                                <a href="https://haproven.netlify.app/" target="_blank" rel="noopener noreferrer"
+                                    class="highlight">
+                                    haproven.netlify.app ↗
+                                </a>
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- 06 PROJECTS -->
+
+            <article class="story-row" id="projects">
+
+                <div class="story-heading">
+                    <span class="story-number">06 — PROJECTS</span>
+                    <h2>My Projects & Platforms</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <h3>Building Digital Products Around Ideas</h3>
+
+                    <p>
+                        I enjoy developing digital platforms that organise
+                        information, solve practical problems and make
+                        technology easier to access. Some of my work is
+                        connected with the Haproven ecosystem, while other
+                        projects are independent experiments and learning
+                        initiatives.
+                    </p>
+
+                    <div class="detail-list">
+
+                        <div class="detail-item">
+                            <strong>HaproID — Digital Identity</strong>
+                            <span>
+                                A profile platform for presenting identity,
+                                professional information, skills, portfolios
+                                and social links.
+                            </span>
+
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>GitProHub — Project Discovery</strong>
+                            <span>
+                                A project discovery and showcase platform
+                                designed around GitHub repositories and
+                                project information.
+                            </span>
+
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>HaproBase — Developer Resources</strong>
+                            <span>
+                                A collection of web resources, utilities
+                                and reusable development ideas.
+                            </span>
+
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Hapro-CERT — Certificate Verification</strong>
+                            <span>
+                                A certificate information and verification
+                                initiative designed to make certificate
+                                details easier to access.
+                            </span>
+
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Ramni Deep Dham — Digital Initiative</strong>
+                            <span>
+                                A community-focused digital platform created
+                                to make local information more accessible.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <p>
+                        These projects help me explore different aspects
+                        of web development, including frontend interfaces,
+                        APIs, structured data, documentation, SEO and
+                        deployment.
+                    </p>
+
+                    <p>
+                        <a href="https://codersusheel.netlify.app/pages/projects/" target="_blank"
+                            rel="noopener noreferrer" class="highlight">
+                            Explore All Projects ↗
+                        </a>
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <article class="story-row" id="social-impact">
+
+                <div class="story-heading">
+                    <span class="story-number">07 — SOCIAL IMPACT</span>
+                    <h2>Community & Social Contributions</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <h3>Learning Beyond the Classroom</h3>
+
+                    <p>
+                        Along with my studies and development work, I have also taken
+                        part in social activities and community programmes. I joined
+                        <span class="highlight">Salam Namaste Radio</span> as a volunteer
+                        to learn new things, gain experience and help people through
+                        different activities.
+                    </p>
+
+                    <p>
+                        During this time, I took part in awareness programmes, field
+                        visits, cultural events, media work and event management
+                        activities in Noida, Ghaziabad and Delhi.
+                    </p>
+
+                    <div class="div">
+
+                        <h3>Salam Namaste Radio — Volunteer</h3>
+
+                        <p>
+                            I joined Salam Namaste Radio to learn how a radio station
+                            works and gain experience outside the classroom. I helped
+                            with community programmes, awareness campaigns, event
+                            activities, media coverage and daily station work.
+                        </p>
+
+                        <h3>BIS Quality Run — 2024</h3>
+
+                        <p>
+                            In 2024, I took part in a 5 KM BIS Quality Run at
+                            Noida Stadium through my college. I also received
+                            a certificate for participating in the event.
+                        </p>
+
+                        <h3>BIS Quality Awareness Activities</h3>
+
+                        <p>
+                            I visited different areas in Noida and Ghaziabad to
+                            spread awareness about BIS, Indian Standards and
+                            product quality. I was given a task to reach 30 people
+                            and explain why quality standards are important.
+                            I completed the task and also helped other volunteers
+                            with their work.
+                        </p>
+
+                        <h3>Jago Grahak Jago — Consumer Awareness</h3>
+
+                        <p>
+                            I helped spread awareness about consumer rights and
+                            product quality. At IMS Noida, I supported a consumer
+                            awareness stall and helped create videos about safe
+                            buying, consumer rights and the National Consumer
+                            Helpline <span class="highlight">1915</span>.
+                        </p>
+
+                        <p>
+                            I also took part in awareness programmes in different
+                            residential societies across Noida and Ghaziabad,
+                            where we shared useful information with residents.
+                        </p>
+
+                        <h3>Manak Mahotsav — Volunteer</h3>
+
+                        <p>
+                            I volunteered at Manak Mahotsav and helped with event
+                            activities and coordination. I also learned more about
+                            Indian Standards, product quality and teamwork.
+                        </p>
+
+                        <h3>Health Awareness Programme — India Gate, 2025</h3>
+
+                        <p>
+                            On 30 January 2025, I visited India Gate, New Delhi,
+                            with three friends as part of Salam Namaste Radio.
+                            We covered a health awareness programme about dengue,
+                            malaria and other neglected tropical diseases.
+                            We recorded the programme to help share important
+                            health information with more people.
+                        </p>
+
+                        <h3>TB Awareness Campaign — Ghaziabad</h3>
+
+                        <p>
+                            I took part in activities related to the
+                            <span class="highlight">"TB Harega, Desh Jeetega"</span>
+                            campaign. I also joined a radio awareness programme
+                            with Yashika to help spread awareness about tuberculosis.
+                        </p>
+
+                        <p>
+                            During this work, I visited the District Magistrate's
+                            Office in Ghaziabad, where ministers, MLAs and other
+                            respected guests were present. Seeing their work and
+                            the way such programmes were managed inspired me.
+                            It also strengthened my wish to do something meaningful
+                            for India.
+                        </p>
+
+                        <h3>Radio Station Operations & Media Work</h3>
+
+                        <p>
+                            I also helped with the daily work of the radio station.
+                            My tasks included organising photos, videos and activity
+                            records, helping with documentation and account-related
+                            records, and opening or closing the station when the
+                            regular staff member was unavailable.
+                        </p>
+
+                        <p>
+                            I also helped with programme follow-ups and keeping
+                            records of activities. This experience improved my
+                            communication, teamwork and organisational skills.
+                        </p>
+
+                        <h3>Yuva Mahotsav — 2024</h3>
+
+                        <p>
+                            I participated in Yuva Mahotsav 2024, where I made
+                            a traditional Mithila painting. It gave me a chance
+                            to show my creativity and learn more about Mithila's
+                            art and culture.
+                        </p>
+
+                        <h3>Holi Celebration — Radha Krishna Theme</h3>
+
+                        <p>
+                            At IMS Noida, I took part in a Holi celebration with
+                            a Radha Krishna theme. It was my first stage performance
+                            in front of a large audience. I played the role of one
+                            of Lord Krishna's companions and took part in dance,
+                            drama and dialogues.
+                        </p>
+
+                        <p>
+                            This experience helped me overcome my fear of performing
+                            on stage and made me more confident while speaking
+                            and performing in front of people.
+                        </p>
+
+                        <h3>What I Learned</h3>
+
+                        <p>
+                            These experiences helped me learn how to work with
+                            people, communicate with the public, manage activities
+                            and take responsibility. They also gave me a chance
+                            to understand real-world problems and work as part
+                            of a team.
+                        </p>
+
+                        <p>
+                            I joined these activities mainly to learn and gain
+                            experience. Even though I did not receive a formal
+                            experience letter, the work I did and the lessons
+                            I learned are an important part of my journey.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+
+
+
+
+            <!-- 08 INITIATIVE & LEADERSHIP -->
+
+            <article class="story-row" id="initiative-leadership">
+
+                <div class="story-heading">
+                    <span class="story-number">08 — INITIATIVE & LEADERSHIP</span>
+                    <h2>From Ideas to Real Initiatives</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <p>
+                        After gaining experience through volunteering and
+                        community activities, I started taking initiatives
+                        of my own. I wanted to move beyond participation
+                        and create meaningful opportunities for students
+                        and local communities. This led me to organize
+                        activities independently and gradually build
+                        initiatives through Haproven.
+                    </p>
+
+                    <div class="div">
+
+
+                        <h3>Vishnupur Chhath Puja Speech Competition — 2025</h3>
+
+                        <p>
+                            On 28 October 2025, I organized the Vishnupur Chhath Puja
+                            Speech Competition through Haproven, in collaboration with
+                            Adarsh Nav Yuvak Mitragan Chhath Puja Samiti, near Gandhi
+                            Chowk, Vishnupur, Bihar.
+                        </p>
+
+                        <p>
+                            Around 30 children participated in the competition and got
+                            an opportunity to express their thoughts, learn about the
+                            cultural importance of Chhath Puja and improve their
+                            public-speaking skills. I managed the event planning,
+                            student coordination, digital registration and certificate
+                            arrangements. A total of 26 certificates were issued.
+                        </p>
+
+                        <p>
+                            I contributed to organizing the activity and
+                            helped cover the remaining expenses using my
+                            personal savings. It was one of my early
+                            experiences of taking responsibility for
+                            something beyond my regular academic activities.
+                        </p>
+
+                        <h3>Technology Awareness Programme — 2026</h3>
+
+                        <p>
+                            On 8 July 2026, I conducted a technology awareness
+                            programme at S.J. High School, Khairwa Bishnupur,
+                            Bihar. The initiative focused on introducing
+                            students to technology, digital learning, and
+                            its importance in everyday life.
+                        </p>
+
+                        <p>
+                            It gave me an opportunity to share my interest
+                            in technology with students and encourage them
+                            to explore digital opportunities.
+                        </p>
+
+                        <h3>Vishnupur Art & Painting Competition — 2026</h3>
+
+                        <p>
+                            On 19 November 2026, I organized the Vishnupur
+                            Art & Painting Competition through Haproven.
+                            The initiative provided students with a platform
+                            to express their creativity and showcase their
+                            artistic abilities.
+                        </p>
+
+                        <p>
+                            A total of 32 students participated. I handled
+                            event coordination and arrangements for
+                            participant recognition. All 32 participants
+                            received appreciation gifts, including 15
+                            printed and 17 digital certificates.
+                        </p>
+
+                        <h3>Haproven Jugaad Science Challenge — 2026</h3>
+
+                        <p>
+                            On 2 December 2026, I organized the Haproven
+                            Jugaad Science Challenge at Rankers 50 Classes,
+                            Vishnupur. The initiative encouraged students
+                            to explore science through practical models,
+                            creative ideas, and locally available materials.
+                        </p>
+
+                        <p>
+                            A total of 18 students participated. Haproven
+                            funded the event, while Rankers 50 Classes
+                            provided the venue and supported student
+                            participation. All participants received gifts,
+                            and 15 students received certificates.
+                        </p>
+
+                        <h3>Student Fee Support Initiative — Haproven 2026</h3>
+
+                        <p>
+                            I am also exploring a student-focused fee support
+                            initiative through Haproven, with the aim of
+                            helping eligible students access educational
+                            assistance. The initiative is being developed
+                            with consideration for eligibility and
+                            institutional participation.
+                        </p>
+
+                        <h3>What I Learned</h3>
+
+                        <p>
+                            Taking these initiatives gave me practical
+                            experience in planning, budgeting, event
+                            coordination, communication, resource management,
+                            and working with students and institutions.
+                            I learned how to turn an idea into an organized
+                            activity and take responsibility for its execution.
+                        </p>
+
+                        <p>
+                            These experiences have motivated me to continue
+                            building initiatives through Haproven and create
+                            more opportunities in education, technology,
+                            creativity, and community development.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+
+            <!-- 09 TECHNICAL SKILLS -->
+
+            <article class="story-row" id="skills">
+
+                <div class="story-heading">
+                    <span class="story-number">09 — TECHNOLOGY</span>
+                    <h2>Technical Skills</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <h3>Technologies I Work With</h3>
+
+                    <p>
+                        My technical toolkit is focused on web development,
+                        frontend engineering and digital platforms.
+                        I have different levels of experience across
+                        these technologies and continue to improve
+                        through practical use.
+                    </p>
+
+                    <div class="detail-list">
+
+                        <div class="detail-item">
+                            <strong>Frontend</strong>
+                            <span>HTML5 · CSS3 · JavaScript · Responsive Design</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Backend & Data</strong>
+                            <span>PHP · JSON · REST APIs · Basic Node.js Concepts</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Databases</strong>
+                            <span>MongoDB · MySQL Learning</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Programming Fundamentals</strong>
+                            <span>C · C++ · C# · Java</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Tools & Platforms</strong>
+                            <span>VS Code · Git · GitHub · Figma</span>
+                        </div>
+
+                        <div class="detail-item">
+                            <strong>Deployment & Web Practices</strong>
+                            <span>Netlify · Vercel · PWA · Technical SEO</span>
+                        </div>
+
+                    </div>
+
+                    <h3>Currently Learning</h3>
+
+                    <p>
+                        I am continuing to strengthen my understanding
+                        of JavaScript, JSON, databases, APIs, backend
+                        development, MySQL and cloud deployment basics.
+                        I prefer learning through documentation,
+                        experimentation and building practical projects.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+
+            <!-- 11 VISION -->
+
+            <article class="story-row" id="vision">
+
+                <div class="story-heading">
+                    <span class="story-number">11 — THE FUTURE</span>
+                    <h2>My Vision</h2>
+                </div>
+
+                <div class="story-content">
+
+                    <h3>Always Learning, Always Building</h3>
+
+                    <p>
+                        My goal is to continue growing as a software
+                        developer by strengthening my technical skills,
+                        gaining practical experience and building
+                        useful digital products.
+                    </p>
+
+                    <p>
+                        I want to explore full-stack development,
+                        improve my understanding of application
+                        architecture and create web solutions that
+                        are reliable, accessible and easy to use.
+                    </p>
+
+                    <p>
+                        I also want to grow Haproven into a meaningful
+                        technology ecosystem where students, learners,
+                        developers and creators can connect, share ideas,
+                        participate in activities and build projects.
+                    </p>
+
+                    <p>
+                        Open-source development, digital products,
+                        technology awareness and student-focused
+                        initiatives are also important areas I want
+                        to keep exploring.
+                    </p>
+
+                    <p>
+                        I understand that growth takes time. My focus
+                        is to keep learning, take responsibility for
+                        my work, improve through experience and create
+                        things that can make a positive difference.
+                    </p>
+
+                    <h3>My Journey Is Still Being Written</h3>
+
+                    <p>
+                        From early website experiments to independent
+                        projects, professional experience and building
+                        Haproven, every stage has taught me something
+                        valuable.
+                    </p>
+
+                    <p>
+                        I am still learning, still building and still
+                        discovering what is possible. This portfolio
+                        is a record of that ongoing journey.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+        <!-- MAIN WEBSITE SECTION -->
+
+        <section class="main-website-section">
+
+            <div class="hero-label">EXPLORE MORE</div>
+
+            <h2>
+                Discover My
+                <span>Main Website</span>
+            </h2>
+
+            <p>
+                Explore my portfolio, professional journey, projects,
+                technical skills and latest work through my main website.
+            </p>
+
+            <a href="https://codersusheel.netlify.app/" target="_blank" rel="noopener noreferrer">
+                Visit Main Website ↗
+            </a>
+
+            <style>
+                /* ================= MAIN WEBSITE SECTION ================= */
+
+                .main-website-section {
+                    margin-top: 70px;
+                    padding: 55px 25px;
+                    text-align: center;
+                    background: #0d2b59;
+                    border: 1px solid #1e40af;
+                    border-radius: 16px;
+                }
+
+                .main-website-section .hero-label {
+                    color: #93c5fd;
+                    font-size: 12px;
+                    font-weight: 700;
+                    letter-spacing: 2px;
+                    margin-bottom: 15px;
+                }
+
+                .main-website-section h2 {
+                    font-size: clamp(26px, 4vw, 38px);
+                    font-weight: 750;
+                    color: #ffffff;
+                    margin-bottom: 15px;
+                }
+
+                .main-website-section h2 span {
+                    color: #60a5fa;
+                }
+
+                .main-website-section p {
+                    max-width: 580px;
+                    margin: 0 auto 25px;
+                    color: #dbeafe;
+                    font-size: 15px;
+                    line-height: 1.8;
+                }
+
+                .main-website-section a {
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 12px 25px;
+                    background: #ffffff;
+                    color: #1d4ed8;
+                    text-decoration: none;
+                    font-size: 14px;
+                    font-weight: 700;
+                    border-radius: 8px;
+                    transition: 0.25s ease;
+                }
+
+                .main-website-section a:hover {
+                    background: #bfdbfe;
+                    transform: translateY(-2px);
+                }
+
+                @media (max-width: 600px) {
+                    .main-website-section {
+                        margin-top: 45px;
+                        padding: 40px 18px;
+                    }
+                }
+            </style>
+
+        </section>
+
+
+        <br><br>
+
+
+
+    </main>
+
+
+
+
+
+
+    <footer class="copyright">
+        © <span id="currentYear">2026</span> Susheel Kumar Prajapati · Codersusheel
+    </footer>
+
+    <script>
+        // Automatically update copyright year
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
