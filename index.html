@@ -10,7 +10,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Susheel Kumar Prajapati (Codersusheel) | Full Stack Software Engineer</title>
+    <title>Susheel Kumar Prajapati (Codersusheel) | Software Engineer</title>
 
     <meta name="description"
         content="Susheel Kumar Prajapati, professionally known as Codersusheel, is a Full Stack Software Engineer and Founder of Haproven Tech Community, focused on building practical web applications, APIs and technology projects.">
@@ -284,7 +284,7 @@
             margin-bottom: 17px;
         }
 
-        .intro-step h1 {
+        .intro-step h2 {
             font-size: clamp(30px, 6vw, 62px);
             font-weight: 750;
             letter-spacing: -2px;
@@ -338,7 +338,7 @@
         .enter-button {
             position: relative;
             min-width: 230px;
-            padding: 16px 45px 13px 25px;
+            padding: 16px 40px 13px 25px;
             border: 1px solid #3b82f6;
             border-radius: 12px;
             background: #2563eb;
@@ -362,8 +362,8 @@
 
         .button-icon {
             position: absolute;
-            right: 18px;
-            top: 14px;
+            right: 30px;
+            top: 12px;
             font-size: 19px;
         }
 
@@ -458,7 +458,7 @@
             }
         }
 
-  
+
         @media(prefers-reduced-motion: reduce) {
 
             .intro-step,
@@ -479,72 +479,118 @@
                 opacity: 1;
             }
         }
+
+        .brand-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .brand-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
     </style>
 </head>
 
 <body>
 
-    <!-- ================= WELCOME INTRO ================= -->
+
+
+
+    <!-- ================= WELCOME SCREEN ================= -->
 
     <section class="welcome-screen" id="welcomeScreen">
 
         <div class="welcome-content">
 
+            <!-- WELCOME LABEL -->
             <div class="welcome-label">
-                WELCOME TO MY DIGITAL WORLD
+                <span class="welcome-dot"></span>
+                <!-- <span>WELCOME TO MY DIGITAL WORLD</span> -->
             </div>
 
+            <!-- INTRO ANIMATION -->
             <div class="intro-animation">
 
+                <!-- 01: PERSONAL INTRO -->
                 <div class="intro-step step-one">
+
                     <span class="intro-small">HELLO, I'M</span>
-                    <h1>Susheel Kumar Prajapati</h1>
-                    <p>IT Student · Software Developer</p>
+
+                    <h2>Susheel Kumar</h2>
+
                 </div>
 
+                <!-- 02: PROFESSIONAL IDENTITY -->
                 <div class="intro-step step-two">
-                    <span class="intro-small">KNOWN AS</span>
-                    <h1 class="blue-text">Codersusheel</h1>
-                    <p>Building practical digital experiences.</p>
+                    <span class="intro-small">MY PROFESSION</span>
+                    <h2 class="blue-text">Software Engineer</h2>
                 </div>
 
+                <!-- 03: FOUNDER INTRO -->
                 <div class="intro-step step-three">
+
                     <span class="intro-small">FOUNDER OF</span>
-                    <h1 class="purple-text">Haproven</h1>
-                    <p>Where Ideas Get Proven.</p>
+
+                    <h2 class="purple-text">Haproven</h2>
+
                 </div>
+
+
 
             </div>
 
+            <!-- WELCOME FOOTER -->
             <div class="welcome-footer">
 
                 <div class="intro-line">
                     <span></span>
                 </div>
 
-                <p class="welcome-message">
-                    Ideas. Technology. Creativity. Possibilities.
-                </p>
+                <!-- <p class="welcome-message">
+                Learn <span>·</span> Build <span>·</span>
+                Create <span>·</span> Inspire
+            </p>
+            <br> -->
 
-                <button class="enter-button" id="enterWebsite">
-                    <span id="enterText">Enter Website</span>
-                    <span class="button-icon">↗</span>
-                    <span class="button-subtitle">EXPLORE WITH MUSIC ♫</span>
+                <!-- ENTER BUTTON -->
+                <button class="enter-button" id="enterWebsite" type="button" aria-label="Explore my website">
+
+                    <span class="enter-button-content">
+                        <span id="enterText">Let's Explore</span>
+                        <span class="button-icon">↗</span>
+                    </span>
+
+                    <span class="button-subtitle">
+                    </span>
+                    <!-- <span class="button-subtitle">
+                        STEP INTO MY WORLD <span>♫</span>
+                    </span> -->
+
                 </button>
-
-                <!-- <p class="welcome-hint" id="welcomeHint">
-                    Your experience is about to begin.
-                </p> -->
 
             </div>
 
         </div>
 
+        <!-- COPYRIGHT -->
         <div class="welcome-copyright">
-            © 2026 Codersusheel
+            <span>© 2027 codersusheel</span>
         </div>
 
     </section>
+
+
+
+
+
+
+
+
 
 
     <!-- ================= MAIN WEBSITE ================= -->
@@ -552,94 +598,9 @@
     <div id="mainWebsite" hidden>
 
         <main class="player"></main>
-        <!-- <main class="player">
-
-            <div class="music-icon">♫</div>
-
-            <h1>Background Music</h1>
-
-            <p class="description">
-                Enjoy your music while exploring the website.
-            </p>
-
-            <div class="status" id="status">
-                Welcome — Enter the website to start music
-            </div>
-
-            <div class="progress-area">
-
-                <input type="range" id="progress" min="0" max="100" value="0" aria-label="Music progress">
-
-                <div class="time">
-                    <span id="currentTime">00:00</span>
-                    <span id="duration">00:00</span>
-                </div>
-
-            </div>
-
-            <div class="controls">
-
-                <button id="restartButton" title="Restart">
-                    ↺
-                </button>
-
-                <button class="play-btn" id="playButton">
-                    ▶ Play
-                </button>
-
-                <button id="pauseButton" title="Pause">
-                    Ⅱ
-                </button>
-
-            </div>
-
-            <div class="volume-area">
-
-                <label for="volume">Volume</label>
-
-                <input type="range" id="volume" min="0" max="1" step="0.01" value="0.7" aria-label="Music volume">
-
-            </div>
-
-            <div class="section-title">
-                Website Refresh Control
-            </div>
-
-            <div class="mode" id="modeBox">
-
-                <div class="mode-row">
-
-                    <div>
-                        <div class="mode-name" id="modeName">
-                            Visitor Mode
-                        </div>
-
-                        <div class="mode-description" id="modeDescription">
-                            Refresh shortcuts are blocked where supported.
-                        </div>
-                    </div>
-
-                    <button class="admin-btn" id="adminButton">
-                        Enable Admin
-                    </button>
-
-                </div>
-
-                <button class="refresh-btn" id="refreshButton">
-                    ⟳ Refresh Player
-                </button>
-
-            </div>
-
-            <p class="note" id="note">
-                Music is enabled only on the main page.
-            </p>
-
-        </main> -->
 
 
-
-           <section class="hero" aria-label="Susheel Kumar Prajapati profile">
+        <section class="hero" aria-label="Susheel Kumar Prajapati profile">
 
             <!-- ================= LEFT CONTENT ================= -->
 
@@ -647,9 +608,11 @@
 
                 <div class="brand">
 
+                    <!-- <i class="fas fa-code">🌐</i> -->
                     <div class="brand-icon">
-                        <i class="fas fa-code"></i>
+                        <img src="https://github.com/codersusheel.png" alt="">
                     </div>
+
 
                     <div class="brand-name">
                         Codersusheel
@@ -807,7 +770,7 @@
 
 
 
-      <script>
+    <script>
 
         async function sharePage() {
 
@@ -854,7 +817,7 @@
     </audio>
 
 
-     <style>
+    <style>
         /* =========================================
    CODERSUSHEEL - COMPLETE HERO CSS
    Premium Blue | Responsive | 100VH
